@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+type: dataset
+title: "U.S. airport fare gaps and quarterly rankings, Q3 2025 to Q1 2026"
+message: >-
+  Cite this dataset for the airport comparisons and credit the U.S. Department of Transportation for the source fares.
+authors:
+  - name: Ignav
+    website: https://ignav.com/
+version: "1.1.0"
+date-released: "2026-12-20"
+commit: 6aeac59bf00096c21d4cea06fd9b2f60ba92b218
+license: MIT
+repository-code: https://github.com/gusgordon/us-airport-fare-gaps
+url: https://gusgordon.github.io/us-airport-fare-gaps/
+abstract: >-
+  A comparison of published U.S. Department of Transportation fares across
+  airports that serve the same city market. The Q1 2026 analysis contains
+  561 airport comparisons. A separate panel follows 441 comparable groups
+  for three quarters. All amounts are historical each-way means in USD.
+keywords:
+  - airfare
+  - U.S. airports
+  - city markets
+  - transportation
+references:
+  - type: data
+    authors:
+      - name: U.S. Department of Transportation
+    title: "Consumer Airfare Report: Table 1a - All U.S. Airport Pair Markets"
+    url: https://data.transportation.gov/Aviation/Consumer-Airfare-Report-Table-1a-All-U-S-Airport-P/tfrh-tu9e
+    date-accessed: "2026-12-20"
