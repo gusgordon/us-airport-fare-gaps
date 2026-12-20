@@ -1,0 +1,84 @@
+h1 {font-size:clamp(2.8rem,4.9vw,4.05rem)}
+.example {margin:16px 0 22px;border-collapse:separate;border-spacing:4px}
+.example td,.example tbody th,#choices th {font:600 1rem var(--mono)}
+.example td,.example th {border:0;padding:13px 10px;text-align:center}
+.example tbody th,.example thead th:first-child {text-align:left;padding-left:0}
+.example td {background:#e8ecf0}
+.example .chosen {background:#d8e8ff;color:#003989}
+.example .low,#choices .low {background:#dcf4e4;color:#075335}
+#compare:focus {outline:none}
+#tool:not([hidden])+.fallback {display:none}
+.controls {grid-template-columns:2fr 1fr}
+.split {display:grid;grid-template-columns:1.08fr 1fr;align-items:start;gap:5%;margin-top:32px}
+.split>* {min-width:0}
+#choices {border-collapse:separate;border-spacing:5px;table-layout:fixed}
+#choices th,#choices td {text-align:center;border:0;padding:0}
+#choices th:first-child {text-align:left;width:48px}
+#choices thead th {font-size:.9rem;padding:4px 0}
+#choices caption {font-weight:640;font-size:1.07rem;letter-spacing:-.02em;text-align:left;line-height:1.36;margin-bottom:12px}
+#choices button {display:block;width:100%;font:610 clamp(.85rem,1.4vw,1.1rem) var(--mono);letter-spacing:-.04em;background:#eef1f6;border:2px solid transparent;color:var(--ink);min-height:70px;border-radius:5px;cursor:pointer;padding:0}
+#choices button:hover {border-color:#7294bb}
+#choices button[aria-pressed=true] {background:var(--blue);color:white}
+#choices button small {display:block;font:630 .69rem/1.1 system-ui,sans-serif;letter-spacing:.02em;margin-top:4px}
+#choices button:focus-visible,.flip input:focus-visible {outline:3px solid #c5590a;outline-offset:1px}
+#excluded {margin-top:9px}
+#result {padding:24px 25px;background:#f6f8fa;border-top:2px solid var(--ink)}
+#finding {font-size:1.18rem;font-weight:610;letter-spacing:-.023em;line-height:1.34;margin-top:9px;text-wrap:pretty}
+#steps {display:grid;grid-template-columns:auto min-content;align-items:baseline;column-gap:10px;margin:15px 0}
+#steps dt,#steps dd {border-bottom:1px solid #dce3ec;padding:8px 0}
+#steps dt {font-size:.9rem}
+#steps dd {margin:0;text-align:right;white-space:pre;font:580 .91rem var(--mono)}
+#steps dt:last-of-type,#steps dd:last-of-type {color:#075335;font-weight:650}
+#share span {padding:0 5px}
+.flip {display:flex;align-items:center;gap:8px;line-height:1.34;font-size:.86rem;font-weight:560;cursor:pointer;width:fit-content;margin-top:14px}
+.flip input {width:18px;height:18px;flex:none;margin:0;accent-color:var(--blue)}
+#cases {scroll-margin:22px}
+.cases {margin:16px 0 0}
+.cases tbody {font-size:.91rem}
+.cases tbody th,.cases tbody td:nth-child(3) {font-family:var(--mono)}
+.cases td:last-child {font-weight:640}
+.cases a {display:block;white-space:nowrap;padding:5px 0}
+.cases td,.cases th {padding-block:6px}
+#method h3 {margin-bottom:14px}
+#files ul {margin-top:20px}
+@media (max-width:1020px) {
+  .split {gap:3%;grid-template-columns:1fr 1fr}
+  #result {padding:18px 16px}
+  #choices {border-spacing:3px}
+  #choices th:first-child {width:38px}
+  #choices th {font-size:.9rem}
+  #choices button {font-size:.81rem}
+  #steps dt,#steps dd {font-size:.78rem}
+  #finding {font-size:1.05rem}
+}
+@media (max-width:905px) {
+  .split {grid-template-columns:1fr;gap:18px;margin-top:22px}
+  #choices button {font-size:.98rem}
+  #steps {grid-template-columns:1fr auto}
+  #steps dt,#steps dd {font-size:.9rem}
+}
+@media (max-width:740px) {
+  h1 {font-size:clamp(2.38rem,9.6vw,3.2rem)}
+  .controls {grid-template-columns:1fr}
+  .example td,.example tbody th {font-size:.92rem}
+  #choices button {min-height:61px}
+  #result {padding:20px 16px}
+  .columns {gap:48px}
+}
+@media (max-width:460px) {
+  .example td,.example th {padding-inline:5px}
+  .example td,.example tbody th {font-size:.86rem}
+  #choices button {font-size:clamp(.69rem,3.35vw,.9rem)}
+  #choices th {font-size:.78rem}
+  #choices th:first-child {width:30px}
+  #choices thead th {font-size:.75rem}
+  #choices button small {font-size:.59rem}
+  #result {padding-inline:10px}
+  #steps dt,#steps dd {font-size:clamp(.68rem,3.25vw,.83rem)}
+  #steps dt {line-height:1.4}
+  #steps {gap:0 3px}
+  #share {font-size:.75rem}
+  #share span {padding:0 1px}
+  .cases tbody,.cases thead th {font-size:clamp(.7rem,3.45vw,.88rem)}
+  .cases td,.cases th {padding-block:7px}
+}

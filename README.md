@@ -26,6 +26,20 @@ The study uses the Q1 extract below plus the same fields for [Q3 2025](https://d
 * In [transitions.csv](docs/changes/transitions.csv), `previous_lead_usd` measures the prior gap between the two lowest averages. `next_winners_prior_gap_usd` measures how far the new leader had been above the earlier minimum. `previous_winners_new_gap_usd` measures how far the former leader is above the new minimum. A group can have more than two airports, so the first two figures can differ even when the leader changes.
 * In [panels.json](docs/changes/panels.json), each airport has three `fares` in chronological order, rounded to cents. Each `within` value is the smallest whole-dollar watchlist limit that includes the airport. A zero marks the lowest average. We compute the thresholds on unrounded values.
 
+## Checking both ends
+
+[Compare 27 fare grids](https://gusgordon.github.io/us-airport-fare-gaps/pairs/) · [Download all starts](docs/pairs/starts.csv) · [Check coverage](docs/pairs/coverage.csv) · [Explore locally with MCP](https://github.com/gusgordon/airport-pair-history-mcp)
+
+Could changing one airport at a time miss the lowest average? In [Chicago and Dallas–Fort Worth](https://gusgordon.github.io/us-airport-fare-gaps/pairs/#2026-Q1-ORD-DAL), ORD–DAL averaged $172.11 each way in Q1 2026. MDW–DAL and ORD–DFW each averaged over $200. Changing both airports to MDW–DFW lowered the average by $39.16.
+
+We kept pairs averaging at least 50 daily passengers and compared airports within the same two DOT city markets in each quarter. In 112 cases, two or more airports qualified on both sides. We kept the 27 cases where every combination of those qualifying airports met the cutoff. An airport with no qualifying pair on that market in that quarter stays outside the grid.
+
+Each of the 138 combinations becomes a starting point once. In **13 starts**, the mean fare rose with every individual change but fell with a joint change. This pattern occurred in eight city-market pairs. Ten of the 13 gaps were at least $10. A grid can contain many starting points and the same market can appear across quarters. The sample gives each start equal weight.
+
+* [starts.csv](docs/pairs/starts.csv) records the airport pair, the best choice after changing exactly one airport and the lowest mean in the grid. `gap_usd` subtracts the grid minimum from the starting fare. `missed_usd` subtracts that minimum from the best mean available while keeping either or both airports. `lower_only_with_two` is 1 if the starting mean beats every single change and the grid minimum beats the start. Comparisons and differences use unrounded fares.
+* [coverage.csv](docs/pairs/coverage.csv) lists all 112 candidates. For each side, `codes` gives the qualifying airports and `outside` lists other codes seen in that city market anywhere in the three extracts. `missing` lists combinations of qualifying codes with no observation meeting the cutoff. An empty list identifies a complete grid.
+* [grids.json](docs/pairs/grids.json) groups the same starts by city-market pair and quarter. The market order follows Table 1a, which combines travel directions.
+
 ## Reproduce it locally
 
 Run the following commands from the repository root with Python 3.10 or newer. The analysis uses the standard library and requires no network or keys.
@@ -33,6 +47,7 @@ Run the following commands from the repository root with Python 3.10 or newer. T
 ```sh
 python3 analyze.py
 python3 changes.py
+python3 pairs.py
 python3 -m unittest
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
@@ -62,3 +77,5 @@ The federal source data is public domain in the United States as indicated in [D
 To cite the study, use Ignav (2026). *U.S. airport fare gaps by city market, Q1 2026.* [Version 1.0.0](https://github.com/gusgordon/us-airport-fare-gaps/tree/v1.0.0).
 
 For the three-quarter results, use Ignav (2026). *[Changes in U.S. airport fare rankings, Q3 2025 to Q1 2026](https://gusgordon.github.io/us-airport-fare-gaps/changes/).* Version 1.1.0.
+
+For the full grids, use Ignav (2026). *[Comparing airports at both ends of a U.S. trip, Q3 2025 to Q1 2026](https://gusgordon.github.io/us-airport-fare-gaps/pairs/).* Version 1.2.0.

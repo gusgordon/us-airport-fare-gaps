@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>When is changing both airports cheaper? U.S. fare data · Ignav</title>
+  <meta name="description" content="In 13 of 138 comparisons, only changing both airports lowered the historical average fare. Explore 27 grids of U.S. DOT data, check each route and download the results.">
+  <link rel="canonical" href="https://gusgordon.github.io/us-airport-fare-gaps/pairs/">
+  <link rel="icon" href="../mark.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="pairs.css">
+  <script src="pairs.js" type="module"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "@id": "https://gusgordon.github.io/us-airport-fare-gaps/pairs/#dataset",
+    "name": "Comparing airports at both ends of a U.S. trip, Q3 2025 to Q1 2026",
+    "description": "138 starting airport pairs in 27 complete fare grids from July 2025 through March 2026. Compares the best single airport change with the lowest historical average across all qualifying combinations in two DOT city markets. A separate file reports coverage for all 112 candidate grids.",
+    "url": "https://gusgordon.github.io/us-airport-fare-gaps/pairs/",
+    "creator": {
+      "@type": "Organization",
+      "name": "Ignav",
+      "url": "https://ignav.com/"
+    },
+    "datePublished": "2026-12-20",
+    "temporalCoverage": "2025-07-01/2026-03-31",
+    "spatialCoverage": {
+      "@type": "Place",
+      "name": "United States"
+    },
+    "license": "https://opensource.org/license/mit",
+    "isAccessibleForFree": true,
+    "version": "1.2.0",
+    "isBasedOn": {
+      "@type": "Dataset",
+      "name": "Domestic Airfare Consumer Report, Table 1a",
+      "url": "https://data.transportation.gov/Aviation/Consumer-Airfare-Report-Table-1a-All-U-S-Airport-P/tfrh-tu9e"
+    },
+    "variableMeasured": [
+      "Mean each-way fare in USD",
+      "Mean daily passengers",
+      "Lowest mean fare after exactly one airport change",
+      "Lowest mean fare among all included pairs",
+      "Whether only a two-airport change could lower the mean"
+    ],
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "name": "Every starting pair",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://gusgordon.github.io/us-airport-fare-gaps/pairs/starts.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "Qualifying and incomplete grids",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://gusgordon.github.io/us-airport-fare-gaps/pairs/coverage.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "Complete fare grids",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://gusgordon.github.io/us-airport-fare-gaps/pairs/grids.json"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#compare">Skip to the airport selector</a>
+  <header class="wrap">
+    <a class="brand" href="https://ignav.com/"><img width="26" height="26" src="../mark.svg" alt=""> Ignav</a>
+    <nav aria-label="Study"><a href="#compare">Explore</a><a href="#method">Method</a><a href="#files">Data</a></nav>
+  </header>
+  <main class="wrap" id="dataset">
+    <article>
+      <div class="intro">
+        <div>
+          <p class="kicker">U.S. fares <span> / </span> Jul 2025–Mar 2026</p>
+          <h1>Can changing one airport at a time miss a lower fare?</h1>
+          <p class="lead">In <strong>13 of 138 comparisons</strong>, every single airport change raised the average fare. Switching both airports revealed a lower average. We found this pattern in eight U.S. city pairs.</p>
+        </div>
+        <figure class="story">
+          <figcaption>Chicago ↔ Dallas–Fort Worth · Q1 2026</figcaption>
+          <table class="example">
+            <caption class="sr">Mean each-way fares in USD between four airports</caption>
+            <thead><tr><th scope="col">Start at ORD–DAL</th><th scope="col">DAL</th><th scope="col">DFW</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ORD</th><td class="chosen">$172.11</td><td>$236.63</td></tr>
+              <tr><th scope="row">MDW</th><td>$200.76</td><td class="low">$132.95</td></tr>
+            </tbody>
+          </table>
+          <p>From O’Hare and Love Field, changing just one end raised the average above $200. Midway and DFW together averaged <strong>$39.16 less</strong> than the starting pair.</p>
+        </figure>
+      </div>
+      <section id="compare" tabindex="-1">
+        <p class="kicker">01 &nbsp; Try a different starting point</p>
+        <h2>Compare every combination</h2>
+        <p id="intro">Choose a market and quarter. Select any fare to make that airport pair your starting point. DOT combines both directions and different types of tickets.</p>
+        <p class="fine" id="loading">The CSV files below include every comparison. Enable JavaScript to use the selector.</p>
+        <div id="tool" hidden>
+          <div class="controls">
+            <label>City markets<select id="city"></select></label>
+            <label>Quarter with complete data<select id="quarter"></select></label>
+          </div>
+          <div class="split">
+            <div class="grid">
+              <table id="choices">
+                <caption id="caption">Average each-way fares in USD</caption>
+                <thead id="labels"></thead><tbody id="matrix"></tbody>
+              </table>
+              <p id="excluded" class="fine"></p>
+            </div>
+            <div id="result" aria-live="polite" aria-atomic="true">
+              <p id="context" class="kicker"></p>
+              <p id="finding"></p>
+              <dl id="steps"></dl>
+              <p class="fine" id="traffic"></p>
+            </div>
+          </div>
+          <p id="share" class="fine"><a id="permalink" href="#compare">Link to this comparison</a> <span>·</span> <a href="#cases">See all 13 cases ↓</a></p>
+          <div id="check">
+            <h3>Check dates for a future trip</h3>
+            <p id="live-note">Prepare a one-way <a href="https://ignav.com/docs/cheapest-dates">fare calendar</a> in the <a href="https://ignav.com/playground">Ignav Playground</a> for one adult. <span id="dates"></span> Each link opens a new tab. Running a search there uses your account.</p>
+            <label class="flip"><input type="checkbox" id="reverse"> Reverse the direction of the live searches</label>
+            <div id="out" class="out"></div>
+          </div>
+        </div>
+        <p class="fine fallback">The <a href="#files">data files</a> include complete and incomplete markets. Each average describes a different mix of travelers.</p>
+      </section>
+      <div class="columns">
+        <section id="cases">
+          <p class="kicker">02 &nbsp; The 13 starting pairs</p>
+          <h2>When only two changes helped</h2>
+          <p>Pick a starting pair to see its grid. The gap compares the starting average with the lowest in that grid. Ten of the 13 gaps were at least $10. Two were under $1.</p>
+          <table class="cases">
+            <caption class="sr">Starting pairs with lower averages only when both airports changed</caption>
+            <thead><tr><th scope="col">Start</th><th scope="col">Quarter</th><th scope="col">Lowest</th><th scope="col">Gap</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="#2026-Q1-ORD-DAL" aria-label="ORD-DAL in 2026-Q1">ORD-DAL</a></th><td>Q1 2026</td><td>MDW-DFW</td><td>$39.16</td></tr>
+              <tr><th scope="row"><a href="#2026-Q1-LAX-FLL" aria-label="LAX-FLL in 2026-Q1">LAX-FLL</a></th><td>Q1 2026</td><td>ONT-MIA</td><td>$28.23</td></tr>
+              <tr><th scope="row"><a href="#2026-Q1-ORD-FLL" aria-label="ORD-FLL in 2026-Q1">ORD-FLL</a></th><td>Q1 2026</td><td>MDW-MIA</td><td>$14.06</td></tr>
+              <tr><th scope="row"><a href="#2025-Q4-ORD-DAL" aria-label="ORD-DAL in 2025-Q4">ORD-DAL</a></th><td>Q4 2025</td><td>MDW-DFW</td><td>$42.64</td></tr>
+              <tr><th scope="row"><a href="#2025-Q4-MIA-IAD" aria-label="MIA-IAD in 2025-Q4">MIA-IAD</a></th><td>Q4 2025</td><td>FLL-DCA</td><td>$35.25</td></tr>
+              <tr><th scope="row"><a href="#2025-Q4-LAX-FLL" aria-label="LAX-FLL in 2025-Q4">LAX-FLL</a></th><td>Q4 2025</td><td>ONT-MIA</td><td>$31.80</td></tr>
+              <tr><th scope="row"><a href="#2025-Q4-ORD-OAK" aria-label="ORD-OAK in 2025-Q4">ORD-OAK</a></th><td>Q4 2025</td><td>MDW-SFO</td><td>$13.03</td></tr>
+              <tr><th scope="row"><a href="#2025-Q4-MDW-MIA" aria-label="MDW-MIA in 2025-Q4">MDW-MIA</a></th><td>Q4 2025</td><td>ORD-FLL</td><td>$0.33</td></tr>
+              <tr><th scope="row"><a href="#2025-Q3-ORD-DAL" aria-label="ORD-DAL in 2025-Q3">ORD-DAL</a></th><td>Q3 2025</td><td>MDW-DFW</td><td>$39.81</td></tr>
+              <tr><th scope="row"><a href="#2025-Q3-MDW-SFO" aria-label="MDW-SFO in 2025-Q3">MDW-SFO</a></th><td>Q3 2025</td><td>ORD-OAK</td><td>$34.00</td></tr>
+              <tr><th scope="row"><a href="#2025-Q3-MHT-IAD" aria-label="MHT-IAD in 2025-Q3">MHT-IAD</a></th><td>Q3 2025</td><td>BOS-DCA</td><td>$20.49</td></tr>
+              <tr><th scope="row"><a href="#2025-Q3-DAL-MIA" aria-label="DAL-MIA in 2025-Q3">DAL-MIA</a></th><td>Q3 2025</td><td>DFW-FLL</td><td>$4.05</td></tr>
+              <tr><th scope="row"><a href="#2025-Q3-HOU-MIA" aria-label="HOU-MIA in 2025-Q3">HOU-MIA</a></th><td>Q3 2025</td><td>IAH-FLL</td><td>$0.84</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section>
+          <p class="kicker">03 &nbsp; Interpretation</p>
+          <h2>The same four airports, three times</h2>
+          <p>Chicago and Dallas–Fort Worth showed the same pattern in each quarter. The gap between ORD–DAL and MDW–DFW was <a href="#2025-Q3-ORD-DAL">$39.81</a> in Q3, <a href="#2025-Q4-ORD-DAL">$42.64</a> in Q4 and <a href="#2026-Q1-ORD-DAL">$39.16</a> in Q1.</p>
+          <p>A single change can look expensive for reasons unrelated to the airport itself. Nonstop service, cabin and passenger mix can vary by route. A $39 historical difference says little about the price of a particular trip.</p>
+          <h3>What if we change the traffic rule?</h3>
+          <p>Higher thresholds can drop individual airports or entire grids. The last column counts starts where every single change raised the mean but a double change lowered it.</p>
+          <table class="stats">
+            <caption class="sr">Sensitivity to the daily passenger minimum per pair</caption>
+            <thead><tr><th scope="col">Min. daily</th><th scope="col">Grids</th><th scope="col">Starts</th><th scope="col">Only both</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">10</th><td>41</td><td>247</td><td>13</td></tr>
+              <tr><th scope="row">25</th><td>36</td><td>177</td><td>12</td></tr>
+              <tr class="focus"><th scope="row">50 <small>Study</small></th><td>27</td><td>138</td><td>13</td></tr>
+              <tr><th scope="row">100</th><td>14</td><td>62</td><td>8</td></tr>
+              <tr><th scope="row">200</th><td>6</td><td>30</td><td>4</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+      <section id="method">
+        <p class="kicker">04 &nbsp; Method and limits</p>
+        <h2>How we chose 27 grids</h2>
+        <p>We used 6,307 observations from the U.S. Department of Transportation’s <a href="https://data.transportation.gov/Aviation/Consumer-Airfare-Report-Table-1a-All-U-S-Airport-P/tfrh-tu9e">Domestic Airfare Consumer Report, Table 1a</a>. We kept airport pairs averaging at least 50 passengers per day in a given quarter. Each airport had to qualify at least once between those same two city markets in that quarter.</p>
+        <p>We found 112 cases with two or more airports on each side. In 85, at least one combination was missing or below the threshold. We dropped those cases. The remaining 27 grids cover 13 pairs of DOT city markets. A grid can be complete even if another airport in that metro area never met the threshold on that market.</p>
+        <p>Every cell in a complete grid gets one turn as the starting point. We compare its unrounded mean with every other cell in its row or column and then with the entire grid. There were no tied fares within a grid. We round the differences to cents after subtraction.</p>
+        <p>The 138 starts reuse routes and repeat some markets over time. Each start gets equal weight. This small sample favors busy routes, and the counts cannot estimate the probability of saving money on a trip. See <a href="https://www.transportation.gov/policy/aviation-policy/air-fare-information-consumers">DOT’s fare definitions</a> for the treatment of fees and extras.</p>
+        <h3>Use the comparison in a fare tracker</h3>
+        <p>Build the full set of <a href="https://ignav.com/docs/airports">airport codes</a> you can reach. Use the same dates, cabin, point of sale and baggage rules across pairs. Check <a href="https://ignav.com/docs/search">individual flights</a> for connections, schedules and transfer costs. The <a href="https://ignav.com/docs/solutions/fare-analytics">fare analytics guide</a> shows how to record comparable quotes over time.</p>
+        <p>To explore the source records locally, install the <a href="https://github.com/gusgordon/airport-pair-history-mcp#connect-a-client">airport history MCP server</a>. Try asking it to compare ORD and DAL for Q1 2026 with a 50-passenger minimum. The local tools run offline after installation. For live quotes, the separate <a href="https://ignav.com/docs/mcp">Ignav MCP server</a> requires an account and uses <a href="https://ignav.com/pricing">request-based pricing</a> after the free allowance.</p>
+      </section>
+      <section id="files">
+        <p class="kicker">05 &nbsp; Data and code</p>
+        <h2>Download the comparisons</h2>
+        <ul>
+          <li><a href="starts.csv" download>Every starting pair <span>CSV · 138 rows ↓</span></a></li>
+          <li><a href="coverage.csv" download>Included and excluded grids <span>CSV · 112 rows ↓</span></a></li>
+          <li><a href="grids.json" download>Interactive grid data <span>JSON · 27 grids ↓</span></a></li>
+          <li><a href="https://github.com/gusgordon/us-airport-fare-gaps/tree/v1.2.0#checking-both-ends">Source and field definitions <span>GitHub ↗</span></a></li>
+          <li><a href="../">Keeping one airport fixed <span>Q1 2026 ↗</span></a></li>
+          <li><a href="../changes/">Changes between quarters <span>441 groups ↗</span></a></li>
+        </ul>
+        <p class="fine">To cite this dataset, use Ignav (2026). <cite>Comparing airports at both ends of a U.S. trip, Q3 2025 to Q1 2026.</cite> Version 1.2.0. The original analysis and code use the MIT license. The U.S. DOT supplied the public historical records.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap">Published by Ignav · 20 December 2026 <a href="#dataset">Back to top ↑</a></footer>
+</body>
+</html>

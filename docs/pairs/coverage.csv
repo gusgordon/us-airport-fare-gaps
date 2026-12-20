@@ -1,0 +1,113 @@
+quarter,market_1,market_2,city_1,city_2,codes_1,codes_2,outside_1,outside_2,observed,possible,missing
+2025-Q3,30194,30852,"Dallas/Fort Worth, TX","Washington, DC (Metropolitan Area)",DAL DFW,BWI DCA IAD,,,5,6,DAL-IAD
+2025-Q3,30194,31453,"Dallas/Fort Worth, TX","Houston, TX",DAL DFW,HOU IAH,,,3,4,DAL-IAH
+2025-Q3,30194,31703,"Dallas/Fort Worth, TX","New York City, NY (Metropolitan Area)",DAL DFW,EWR JFK LGA,,HPN ISP SWF,4,6,DAL-EWR DAL-JFK
+2025-Q3,30194,32457,"Dallas/Fort Worth, TX","San Francisco, CA (Metropolitan Area)",DAL DFW,OAK SFO SJC,,CCR,5,6,DFW-OAK
+2025-Q3,30194,32467,"Dallas/Fort Worth, TX","Miami, FL (Metropolitan Area)",DAL DFW,FLL MIA,,FXE OPF,4,4,
+2025-Q3,30194,32575,"Dallas/Fort Worth, TX","Los Angeles, CA (Metropolitan Area)",DAL DFW,BUR LAX LGB ONT SNA,,HHR SMO,9,10,DFW-LGB
+2025-Q3,30721,30194,"Boston, MA (Metropolitan Area)","Dallas/Fort Worth, TX",BOS PVD,DAL DFW,MHT,,4,4,
+2025-Q3,30721,30852,"Boston, MA (Metropolitan Area)","Washington, DC (Metropolitan Area)",BOS MHT PVD,BWI DCA IAD,,,9,9,
+2025-Q3,30721,30977,"Boston, MA (Metropolitan Area)","Chicago, IL",BOS MHT PVD,MDW ORD,,,6,6,
+2025-Q3,30721,31453,"Boston, MA (Metropolitan Area)","Houston, TX",BOS PVD,HOU IAH,MHT,,4,4,
+2025-Q3,30721,32457,"Boston, MA (Metropolitan Area)","San Francisco, CA (Metropolitan Area)",BOS PVD,SFO SJC,MHT,CCR OAK,3,4,PVD-SJC
+2025-Q3,30721,32467,"Boston, MA (Metropolitan Area)","Miami, FL (Metropolitan Area)",BOS PVD,FLL MIA,MHT,FXE OPF,4,4,
+2025-Q3,30721,32575,"Boston, MA (Metropolitan Area)","Los Angeles, CA (Metropolitan Area)",BOS PVD,LAX ONT SNA,MHT,BUR HHR LGB SMO,4,6,PVD-ONT PVD-SNA
+2025-Q3,30977,30194,"Chicago, IL","Dallas/Fort Worth, TX",MDW ORD,DAL DFW,,,4,4,
+2025-Q3,30977,30647,"Chicago, IL","Cleveland, OH (Metropolitan Area)",MDW ORD,CAK CLE,,,3,4,MDW-CAK
+2025-Q3,30977,30852,"Chicago, IL","Washington, DC (Metropolitan Area)",MDW ORD,BWI DCA IAD,,,5,6,MDW-IAD
+2025-Q3,30977,31453,"Chicago, IL","Houston, TX",MDW ORD,HOU IAH,,,3,4,ORD-HOU
+2025-Q3,30977,31703,"Chicago, IL","New York City, NY (Metropolitan Area)",MDW ORD,EWR HPN JFK LGA,,ISP SWF,5,8,MDW-EWR MDW-HPN MDW-JFK
+2025-Q3,30977,32457,"Chicago, IL","San Francisco, CA (Metropolitan Area)",MDW ORD,OAK SFO SJC,,CCR,6,6,
+2025-Q3,30977,32467,"Chicago, IL","Miami, FL (Metropolitan Area)",MDW ORD,FLL MIA,,FXE OPF,4,4,
+2025-Q3,30977,32575,"Chicago, IL","Los Angeles, CA (Metropolitan Area)",MDW ORD,BUR LAX LGB ONT SNA,,HHR SMO,8,10,ORD-BUR ORD-LGB
+2025-Q3,31066,33195,"Columbus, OH","Tampa, FL (Metropolitan Area)",CMH LCK,PIE TPA,,LAL,2,4,CMH-PIE LCK-TPA
+2025-Q3,31453,30852,"Houston, TX","Washington, DC (Metropolitan Area)",HOU IAH,BWI DCA IAD,,,5,6,HOU-IAD
+2025-Q3,31453,31703,"Houston, TX","New York City, NY (Metropolitan Area)",HOU IAH,EWR JFK LGA,,HPN ISP SWF,4,6,HOU-EWR HOU-JFK
+2025-Q3,31453,32457,"Houston, TX","San Francisco, CA (Metropolitan Area)",HOU IAH,OAK SFO SJC,,CCR,4,6,HOU-SFO IAH-OAK
+2025-Q3,31453,32467,"Houston, TX","Miami, FL (Metropolitan Area)",HOU IAH,FLL MIA,,FXE OPF,4,4,
+2025-Q3,31453,32575,"Houston, TX","Los Angeles, CA (Metropolitan Area)",HOU IAH,BUR LAX LGB ONT SNA,,HHR SMO,8,10,IAH-BUR IAH-LGB
+2025-Q3,31703,30852,"New York City, NY (Metropolitan Area)","Washington, DC (Metropolitan Area)",EWR HPN ISP JFK LGA,BWI DCA IAD,SWF,,8,15,EWR-BWI HPN-BWI HPN-IAD ISP-DCA ISP-IAD JFK-BWI LGA-BWI
+2025-Q3,31703,32457,"New York City, NY (Metropolitan Area)","San Francisco, CA (Metropolitan Area)",EWR JFK LGA,OAK SFO SJC,HPN ISP SWF,CCR,6,9,EWR-OAK JFK-OAK JFK-SJC
+2025-Q3,31703,33195,"New York City, NY (Metropolitan Area)","Tampa, FL (Metropolitan Area)",EWR HPN ISP JFK LGA SWF,PIE TPA,,LAL,6,12,EWR-PIE HPN-PIE ISP-PIE JFK-PIE LGA-PIE SWF-TPA
+2025-Q3,32457,30852,"San Francisco, CA (Metropolitan Area)","Washington, DC (Metropolitan Area)",OAK SFO SJC,BWI DCA IAD,CCR,,7,9,OAK-DCA OAK-IAD
+2025-Q3,32467,30852,"Miami, FL (Metropolitan Area)","Washington, DC (Metropolitan Area)",FLL MIA,BWI DCA IAD,FXE OPF,,6,6,
+2025-Q3,32467,31703,"Miami, FL (Metropolitan Area)","New York City, NY (Metropolitan Area)",FLL MIA,EWR HPN ISP JFK LGA,FXE OPF,SWF,8,10,MIA-HPN MIA-ISP
+2025-Q3,32575,30852,"Los Angeles, CA (Metropolitan Area)","Washington, DC (Metropolitan Area)",LAX LGB ONT SNA,BWI DCA IAD,BUR HHR SMO,,10,12,LGB-DCA LGB-IAD
+2025-Q3,32575,31703,"Los Angeles, CA (Metropolitan Area)","New York City, NY (Metropolitan Area)",BUR LAX ONT SNA,EWR JFK LGA,HHR LGB SMO,HPN ISP SWF,11,12,BUR-EWR
+2025-Q3,32575,32457,"Los Angeles, CA (Metropolitan Area)","San Francisco, CA (Metropolitan Area)",BUR LAX LGB ONT SNA,OAK SFO SJC,HHR SMO,CCR,14,15,LGB-SFO
+2025-Q3,32575,32467,"Los Angeles, CA (Metropolitan Area)","Miami, FL (Metropolitan Area)",LAX ONT SNA,FLL MIA,BUR HHR LGB SMO,FXE OPF,4,6,ONT-FLL SNA-FLL
+2025-Q4,30194,30852,"Dallas/Fort Worth, TX","Washington, DC (Metropolitan Area)",DAL DFW,BWI DCA IAD,,,5,6,DAL-IAD
+2025-Q4,30194,31453,"Dallas/Fort Worth, TX","Houston, TX",DAL DFW,HOU IAH,,,3,4,DAL-IAH
+2025-Q4,30194,31703,"Dallas/Fort Worth, TX","New York City, NY (Metropolitan Area)",DAL DFW,EWR JFK LGA,,HPN ISP SWF,4,6,DAL-EWR DAL-JFK
+2025-Q4,30194,32457,"Dallas/Fort Worth, TX","San Francisco, CA (Metropolitan Area)",DAL DFW,OAK SFO SJC,,CCR,5,6,DFW-OAK
+2025-Q4,30194,32467,"Dallas/Fort Worth, TX","Miami, FL (Metropolitan Area)",DAL DFW,FLL MIA,,FXE OPF,4,4,
+2025-Q4,30194,32575,"Dallas/Fort Worth, TX","Los Angeles, CA (Metropolitan Area)",DAL DFW,BUR LAX LGB ONT SNA,,HHR SMO,9,10,DFW-LGB
+2025-Q4,30647,32467,"Cleveland, OH (Metropolitan Area)","Miami, FL (Metropolitan Area)",CAK CLE,FLL MIA,,FXE OPF,3,4,CAK-MIA
+2025-Q4,30721,30194,"Boston, MA (Metropolitan Area)","Dallas/Fort Worth, TX",BOS PVD,DAL DFW,MHT,,4,4,
+2025-Q4,30721,30852,"Boston, MA (Metropolitan Area)","Washington, DC (Metropolitan Area)",BOS MHT PVD,BWI DCA IAD,,,9,9,
+2025-Q4,30721,30977,"Boston, MA (Metropolitan Area)","Chicago, IL",BOS MHT PVD,MDW ORD,,,5,6,MHT-ORD
+2025-Q4,30721,31453,"Boston, MA (Metropolitan Area)","Houston, TX",BOS PVD,HOU IAH,MHT,,3,4,PVD-IAH
+2025-Q4,30721,32457,"Boston, MA (Metropolitan Area)","San Francisco, CA (Metropolitan Area)",BOS PVD,SFO SJC,MHT,CCR OAK,3,4,PVD-SJC
+2025-Q4,30721,32467,"Boston, MA (Metropolitan Area)","Miami, FL (Metropolitan Area)",BOS MHT PVD,FLL MIA,,FXE OPF,5,6,MHT-MIA
+2025-Q4,30721,32575,"Boston, MA (Metropolitan Area)","Los Angeles, CA (Metropolitan Area)",BOS PVD,LAX ONT SNA,MHT,BUR HHR LGB SMO,4,6,PVD-ONT PVD-SNA
+2025-Q4,30977,30194,"Chicago, IL","Dallas/Fort Worth, TX",MDW ORD,DAL DFW,,,4,4,
+2025-Q4,30977,30647,"Chicago, IL","Cleveland, OH (Metropolitan Area)",MDW ORD,CAK CLE,,,3,4,MDW-CAK
+2025-Q4,30977,30852,"Chicago, IL","Washington, DC (Metropolitan Area)",MDW ORD,BWI DCA IAD,,,5,6,MDW-IAD
+2025-Q4,30977,31453,"Chicago, IL","Houston, TX",MDW ORD,HOU IAH,,,3,4,ORD-HOU
+2025-Q4,30977,31703,"Chicago, IL","New York City, NY (Metropolitan Area)",MDW ORD,EWR HPN JFK LGA,,ISP SWF,6,8,MDW-HPN MDW-JFK
+2025-Q4,30977,32457,"Chicago, IL","San Francisco, CA (Metropolitan Area)",MDW ORD,OAK SFO SJC,,CCR,6,6,
+2025-Q4,30977,32467,"Chicago, IL","Miami, FL (Metropolitan Area)",MDW ORD,FLL MIA,,FXE OPF,4,4,
+2025-Q4,30977,32575,"Chicago, IL","Los Angeles, CA (Metropolitan Area)",MDW ORD,BUR LAX LGB ONT SNA,,HHR SMO,9,10,ORD-LGB
+2025-Q4,31066,33195,"Columbus, OH","Tampa, FL (Metropolitan Area)",CMH LCK,PIE TPA,,LAL,2,4,CMH-PIE LCK-TPA
+2025-Q4,31453,30852,"Houston, TX","Washington, DC (Metropolitan Area)",HOU IAH,BWI DCA IAD,,,5,6,HOU-IAD
+2025-Q4,31453,31703,"Houston, TX","New York City, NY (Metropolitan Area)",HOU IAH,EWR JFK LGA,,HPN ISP SWF,4,6,HOU-EWR HOU-JFK
+2025-Q4,31453,32457,"Houston, TX","San Francisco, CA (Metropolitan Area)",HOU IAH,OAK SFO SJC,,CCR,5,6,IAH-OAK
+2025-Q4,31453,32467,"Houston, TX","Miami, FL (Metropolitan Area)",HOU IAH,FLL MIA,,FXE OPF,4,4,
+2025-Q4,31453,32575,"Houston, TX","Los Angeles, CA (Metropolitan Area)",HOU IAH,BUR LAX LGB ONT SNA,,HHR SMO,8,10,IAH-BUR IAH-LGB
+2025-Q4,31703,30852,"New York City, NY (Metropolitan Area)","Washington, DC (Metropolitan Area)",EWR HPN ISP JFK LGA,BWI DCA IAD,SWF,,8,15,EWR-BWI HPN-BWI HPN-IAD ISP-DCA ISP-IAD JFK-BWI LGA-BWI
+2025-Q4,31703,32457,"New York City, NY (Metropolitan Area)","San Francisco, CA (Metropolitan Area)",EWR JFK LGA,OAK SFO SJC,HPN ISP SWF,CCR,6,9,EWR-OAK JFK-OAK JFK-SJC
+2025-Q4,31703,33195,"New York City, NY (Metropolitan Area)","Tampa, FL (Metropolitan Area)",EWR HPN ISP JFK LGA SWF,PIE TPA,,LAL,6,12,EWR-PIE HPN-PIE ISP-PIE JFK-PIE LGA-PIE SWF-TPA
+2025-Q4,32457,30852,"San Francisco, CA (Metropolitan Area)","Washington, DC (Metropolitan Area)",OAK SFO SJC,BWI DCA IAD,CCR,,7,9,OAK-DCA OAK-IAD
+2025-Q4,32467,30852,"Miami, FL (Metropolitan Area)","Washington, DC (Metropolitan Area)",FLL MIA,BWI DCA IAD,FXE OPF,,6,6,
+2025-Q4,32467,31703,"Miami, FL (Metropolitan Area)","New York City, NY (Metropolitan Area)",FLL MIA,EWR HPN ISP JFK LGA,FXE OPF,SWF,8,10,MIA-HPN MIA-ISP
+2025-Q4,32575,30852,"Los Angeles, CA (Metropolitan Area)","Washington, DC (Metropolitan Area)",LAX LGB ONT SNA,BWI DCA IAD,BUR HHR SMO,,9,12,LGB-DCA LGB-IAD ONT-IAD
+2025-Q4,32575,31703,"Los Angeles, CA (Metropolitan Area)","New York City, NY (Metropolitan Area)",BUR LAX ONT SNA,EWR JFK LGA,HHR LGB SMO,HPN ISP SWF,11,12,BUR-EWR
+2025-Q4,32575,32457,"Los Angeles, CA (Metropolitan Area)","San Francisco, CA (Metropolitan Area)",BUR LAX LGB ONT SNA,OAK SFO SJC,HHR SMO,CCR,14,15,LGB-SFO
+2025-Q4,32575,32467,"Los Angeles, CA (Metropolitan Area)","Miami, FL (Metropolitan Area)",LAX ONT SNA,FLL MIA,BUR HHR LGB SMO,FXE OPF,6,6,
+2026-Q1,30194,30852,"Dallas/Fort Worth, TX","Washington, DC (Metropolitan Area)",DAL DFW,BWI DCA IAD,,,5,6,DAL-IAD
+2026-Q1,30194,31453,"Dallas/Fort Worth, TX","Houston, TX",DAL DFW,HOU IAH,,,3,4,DAL-IAH
+2026-Q1,30194,31703,"Dallas/Fort Worth, TX","New York City, NY (Metropolitan Area)",DAL DFW,EWR JFK LGA,,HPN ISP SWF,4,6,DAL-EWR DAL-JFK
+2026-Q1,30194,32457,"Dallas/Fort Worth, TX","San Francisco, CA (Metropolitan Area)",DAL DFW,OAK SFO SJC,,CCR,5,6,DFW-OAK
+2026-Q1,30194,32467,"Dallas/Fort Worth, TX","Miami, FL (Metropolitan Area)",DAL DFW,FLL MIA,,FXE OPF,4,4,
+2026-Q1,30194,32575,"Dallas/Fort Worth, TX","Los Angeles, CA (Metropolitan Area)",DAL DFW,BUR LAX LGB ONT SNA,,HHR SMO,9,10,DFW-LGB
+2026-Q1,30647,32467,"Cleveland, OH (Metropolitan Area)","Miami, FL (Metropolitan Area)",CAK CLE,FLL MIA,,FXE OPF,3,4,CAK-MIA
+2026-Q1,30721,30194,"Boston, MA (Metropolitan Area)","Dallas/Fort Worth, TX",BOS PVD,DAL DFW,MHT,,3,4,PVD-DAL
+2026-Q1,30721,30852,"Boston, MA (Metropolitan Area)","Washington, DC (Metropolitan Area)",BOS MHT PVD,BWI DCA IAD,,,8,9,PVD-IAD
+2026-Q1,30721,30977,"Boston, MA (Metropolitan Area)","Chicago, IL",BOS PVD,MDW ORD,MHT,,3,4,PVD-MDW
+2026-Q1,30721,32467,"Boston, MA (Metropolitan Area)","Miami, FL (Metropolitan Area)",BOS MHT PVD,FLL MIA,,FXE OPF,5,6,MHT-MIA
+2026-Q1,30721,32575,"Boston, MA (Metropolitan Area)","Los Angeles, CA (Metropolitan Area)",BOS PVD,LAX ONT SNA,MHT,BUR HHR LGB SMO,4,6,PVD-ONT PVD-SNA
+2026-Q1,30977,30194,"Chicago, IL","Dallas/Fort Worth, TX",MDW ORD,DAL DFW,,,4,4,
+2026-Q1,30977,30647,"Chicago, IL","Cleveland, OH (Metropolitan Area)",MDW ORD,CAK CLE,,,3,4,MDW-CAK
+2026-Q1,30977,30852,"Chicago, IL","Washington, DC (Metropolitan Area)",MDW ORD,BWI DCA IAD,,,5,6,MDW-IAD
+2026-Q1,30977,31453,"Chicago, IL","Houston, TX",MDW ORD,HOU IAH,,,3,4,ORD-HOU
+2026-Q1,30977,31703,"Chicago, IL","New York City, NY (Metropolitan Area)",MDW ORD,EWR HPN JFK LGA,,ISP SWF,5,8,MDW-EWR MDW-HPN MDW-JFK
+2026-Q1,30977,32457,"Chicago, IL","San Francisco, CA (Metropolitan Area)",MDW ORD,OAK SFO SJC,,CCR,5,6,ORD-OAK
+2026-Q1,30977,32467,"Chicago, IL","Miami, FL (Metropolitan Area)",MDW ORD,FLL MIA,,FXE OPF,4,4,
+2026-Q1,30977,32575,"Chicago, IL","Los Angeles, CA (Metropolitan Area)",MDW ORD,BUR LAX ONT SNA,,HHR LGB SMO,8,8,
+2026-Q1,31066,33195,"Columbus, OH","Tampa, FL (Metropolitan Area)",CMH LCK,PIE TPA,,LAL,2,4,CMH-PIE LCK-TPA
+2026-Q1,31453,30852,"Houston, TX","Washington, DC (Metropolitan Area)",HOU IAH,BWI DCA IAD,,,5,6,HOU-IAD
+2026-Q1,31453,31703,"Houston, TX","New York City, NY (Metropolitan Area)",HOU IAH,EWR JFK LGA,,HPN ISP SWF,4,6,HOU-EWR HOU-JFK
+2026-Q1,31453,32457,"Houston, TX","San Francisco, CA (Metropolitan Area)",HOU IAH,OAK SFO SJC,,CCR,4,6,IAH-OAK IAH-SJC
+2026-Q1,31453,32467,"Houston, TX","Miami, FL (Metropolitan Area)",HOU IAH,FLL MIA,,FXE OPF,4,4,
+2026-Q1,31453,32575,"Houston, TX","Los Angeles, CA (Metropolitan Area)",HOU IAH,BUR LAX LGB ONT SNA,,HHR SMO,8,10,IAH-BUR IAH-LGB
+2026-Q1,31703,30852,"New York City, NY (Metropolitan Area)","Washington, DC (Metropolitan Area)",EWR HPN ISP JFK LGA,BWI DCA IAD,SWF,,8,15,EWR-BWI HPN-BWI HPN-IAD ISP-DCA ISP-IAD JFK-BWI LGA-BWI
+2026-Q1,31703,32457,"New York City, NY (Metropolitan Area)","San Francisco, CA (Metropolitan Area)",EWR JFK LGA,SFO SJC,HPN ISP SWF,CCR OAK,4,6,EWR-SJC JFK-SJC
+2026-Q1,31703,33195,"New York City, NY (Metropolitan Area)","Tampa, FL (Metropolitan Area)",EWR HPN ISP JFK LGA SWF,PIE TPA,,LAL,6,12,EWR-PIE HPN-PIE ISP-PIE JFK-PIE LGA-PIE SWF-TPA
+2026-Q1,32457,30852,"San Francisco, CA (Metropolitan Area)","Washington, DC (Metropolitan Area)",SFO SJC,BWI DCA IAD,CCR OAK,,5,6,SJC-IAD
+2026-Q1,32467,30852,"Miami, FL (Metropolitan Area)","Washington, DC (Metropolitan Area)",FLL MIA,BWI DCA IAD,FXE OPF,,6,6,
+2026-Q1,32467,31703,"Miami, FL (Metropolitan Area)","New York City, NY (Metropolitan Area)",FLL MIA,EWR HPN ISP JFK LGA,FXE OPF,SWF,9,10,MIA-ISP
+2026-Q1,32467,32457,"Miami, FL (Metropolitan Area)","San Francisco, CA (Metropolitan Area)",FLL MIA,SFO SJC,FXE OPF,CCR OAK,3,4,FLL-SJC
+2026-Q1,32575,30852,"Los Angeles, CA (Metropolitan Area)","Washington, DC (Metropolitan Area)",LAX ONT SNA,BWI DCA IAD,BUR HHR LGB SMO,,8,9,ONT-IAD
+2026-Q1,32575,31703,"Los Angeles, CA (Metropolitan Area)","New York City, NY (Metropolitan Area)",BUR LAX ONT SNA,EWR JFK LGA,HHR LGB SMO,HPN ISP SWF,10,12,BUR-EWR BUR-JFK
+2026-Q1,32575,32457,"Los Angeles, CA (Metropolitan Area)","San Francisco, CA (Metropolitan Area)",BUR LAX LGB ONT SNA,OAK SFO SJC,HHR SMO,CCR,14,15,LGB-SFO
+2026-Q1,32575,32467,"Los Angeles, CA (Metropolitan Area)","Miami, FL (Metropolitan Area)",LAX ONT SNA,FLL MIA,BUR HHR LGB SMO,FXE OPF,6,6,
