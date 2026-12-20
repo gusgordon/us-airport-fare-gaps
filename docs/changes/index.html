@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How often does the lowest-fare airport change? U.S. airport data · Ignav</title>
+  <meta name="description" content="The airport with the lowest average fare changed in 85 of 441 U.S. comparisons. Explore three quarters of DOT fares, test a watchlist and download the data.">
+  <link rel="canonical" href="https://gusgordon.github.io/us-airport-fare-gaps/changes/">
+  <link rel="icon" href="../mark.svg">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="changes.css">
+  <script src="changes.js" type="module"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "@id": "https://gusgordon.github.io/us-airport-fare-gaps/changes/#dataset",
+    "name": "Changes in U.S. airport fare rankings, Q3 2025 to Q1 2026",
+    "description": "882 comparisons between consecutive quarters across 441 groups of U.S. airports. Each group holds one airport fixed and compares an identical set of airports in another DOT city market over three quarters. Includes the lowest average each-way fare by quarter and gaps between airports, derived from U.S. DOT Table 1a.",
+    "url": "https://gusgordon.github.io/us-airport-fare-gaps/changes/",
+    "creator": {
+      "@type": "Organization",
+      "name": "Ignav",
+      "url": "https://ignav.com/"
+    },
+    "datePublished": "2026-12-20",
+    "temporalCoverage": "2025-07-01/2026-03-31",
+    "spatialCoverage": {
+      "@type": "Place",
+      "name": "United States"
+    },
+    "license": "https://opensource.org/license/mit",
+    "isAccessibleForFree": true,
+    "version": "1.1.0",
+    "isBasedOn": {
+      "@type": "Dataset",
+      "name": "Domestic Airfare Consumer Report, Table 1a",
+      "url": "https://data.transportation.gov/Aviation/Consumer-Airfare-Report-Table-1a-All-U-S-Airport-P/tfrh-tu9e"
+    },
+    "variableMeasured": [
+      "Airport with the lowest average fare in each quarter",
+      "Difference between the two lowest mean fares in USD",
+      "Prior fare gap for the next quarter’s lowest airport in USD",
+      "Next fare gap for the prior quarter’s lowest airport in USD"
+    ],
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "name": "Quarter-to-quarter changes",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://gusgordon.github.io/us-airport-fare-gaps/changes/transitions.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "Quarterly airport averages",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://gusgordon.github.io/us-airport-fare-gaps/changes/panels.json"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#compare">Skip to comparisons</a>
+  <header class="wrap">
+    <a class="brand" href="https://ignav.com/"><img width="26" height="26" src="../mark.svg" alt=""> Ignav</a>
+    <nav aria-label="Study">
+      <a href="#watch">Watchlist</a>
+      <a href="#method">Method</a>
+      <a href="#files">Data</a>
+    </nav>
+  </header>
+  <main class="wrap" id="dataset">
+    <article>
+      <div class="intro">
+        <div>
+          <p class="kicker">U.S. fares <span> / </span> Jul 2025–Mar 2026</p>
+          <h1>How often does the lowest-fare airport change?</h1>
+          <p class="lead">In <strong>85 of 441 comparisons</strong>, a different airport took the lead at least once over three quarters. We held one end of each trip fixed and ranked airports at the other end by the average fare travelers paid.</p>
+        </div>
+        <figure class="story">
+          <figcaption>Close leads changed hands more often</figcaption>
+          <p>How often the lowest airport changed next quarter, grouped by the gap between the two lowest averages.</p>
+          <dl class="rates">
+            <div>
+              <dt>Under $10</dt>
+              <dd><span>58 of 143</span><b>40.6%</b></dd>
+              <dd class="rail" aria-hidden="true"><i style="width:40.5594%"></i></dd>
+            </div>
+            <div>
+              <dt>$10 to under $25</dt>
+              <dd><span>28 of 235</span><b>11.9%</b></dd>
+              <dd class="rail" aria-hidden="true"><i style="width:11.9149%"></i></dd>
+            </div>
+            <div>
+              <dt>$25 to under $50</dt>
+              <dd><span>9 of 277</span><b>3.2%</b></dd>
+              <dd class="rail" aria-hidden="true"><i style="width:3.2491%"></i></dd>
+            </div>
+            <div>
+              <dt>$50 or more</dt>
+              <dd><span>3 of 227</span><b>1.3%</b></dd>
+              <dd class="rail" aria-hidden="true"><i style="width:1.3216%"></i></dd>
+            </div>
+          </dl>
+          <p>Two quarter-to-quarter comparisons per group. Each bar runs from 0 to 100%.</p>
+        </figure>
+      </div>
+      <section id="compare" aria-labelledby="chooser">
+        <div class="topline">
+          <h2 id="chooser">Follow a route over time</h2>
+          <span class="stamp">Each-way averages · USD</span>
+        </div>
+        <p id="intro">Pick one of 12 metro areas and the airport at the other end. A diamond ◆ marks the lowest average each quarter.</p>
+        <div id="controls" class="controls" hidden>
+          <label>Compare airports around<select id="metro"></select></label>
+          <label>Hold this airport fixed<select id="fixed"></select></label>
+        </div>
+        <div id="load" role="status"></div>
+        <noscript><p>Enable JavaScript to change the route or try the watchlist. All the numbers are in the <a href="#files">downloads</a>.</p></noscript>
+        <div id="summary" aria-live="polite" aria-atomic="true">
+          <h3 id="route">LAS ↔ San Francisco, CA</h3>
+          <p id="sequence">Lowest average &nbsp; SJC → SFO → OAK</p>
+        </div>
+        <table id="prices">
+          <caption class="sr">Historical each-way average fares by airport and quarter</caption>
+          <thead>
+            <tr><th scope="col">Airport</th><th scope="col">Q3 2025</th><th scope="col">Q4 2025</th><th scope="col">Q1 2026</th></tr>
+          </thead>
+          <tbody id="rows">
+            <tr><th scope="row">OAK</th><td>$147.25</td><td>$177.02</td><td class="low"><span class="sr">Lowest </span>$188.58</td></tr>
+            <tr><th scope="row">SFO</th><td>$149.41</td><td class="low"><span class="sr">Lowest </span>$174.31</td><td>$198.56</td></tr>
+            <tr><th scope="row">SJC</th><td class="low"><span class="sr">Lowest </span>$144.39</td><td>$183.91</td><td>$216.40</td></tr>
+          </tbody>
+        </table>
+        <p class="fine">DOT combines both directions and cabin classes. A low average does not guarantee a lower fare on your travel date.</p>
+        <div class="below">
+          <a id="detail" href="../#compare-32457-LAS">See Q1 passenger counts and prepare a live search ↗</a>
+          <a id="share-route" href="#route-32457-LAS-25" hidden>Link to this view</a>
+        </div>
+      </section>
+      <div class="columns">
+        <section aria-labelledby="example">
+          <p class="kicker">01 &nbsp; Bay Area</p>
+          <h2 id="example">Three quarters, three leaders</h2>
+          <p>For trips between Las Vegas and the Bay Area, San José had the lowest average in Q3 2025 at $144.39. San Francisco led in Q4 at $174.31. Oakland led in Q1 2026 at $188.58.</p>
+          <p>In Q3, Oakland was second at $2.86 above San José. San Francisco ranked third at $5.02 above San José. Monitoring only the two lowest airports would have missed the next leader.</p>
+          <p><a href="#watch-32457-LAS-5">Try this case with a $5 limit</a></p>
+        </section>
+        <section aria-labelledby="frequency">
+          <p class="kicker">02 &nbsp; Across all 441 groups</p>
+          <h2 id="frequency">How unusual was that?</h2>
+          <p>Only three groups had a different leader in every quarter. The other two were <a href="#route-32575-BNA-25">Nashville and Los Angeles</a> and <a href="#route-31703-CLT-25">Charlotte and New York</a>.</p>
+          <table class="stats">
+            <caption class="sr">Number of changes of the lowest airport in three quarters</caption>
+            <thead><tr><th scope="col">Pattern</th><th scope="col">Groups</th><th scope="col">Share</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Same leader throughout</th><td>356</td><td>80.7%</td></tr>
+              <tr><th scope="row">Changed once</th><td>72</td><td>16.3%</td></tr>
+              <tr><th scope="row">Switched back</th><td>10</td><td>2.3%</td></tr>
+              <tr class="focus"><th scope="row">Three different leaders</th><td>3</td><td>0.7%</td></tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+      <section id="watch" aria-labelledby="watch-title">
+        <p class="kicker">03 &nbsp; Watchlist simulator</p>
+        <h2 id="watch-title">How many airports would you keep?</h2>
+        <p>Start with each group’s lowest average. Keep every airport within the amount below, then check whether the list includes the next quarter’s leader. Set the limit to $0 to keep only the previous leader.</p>
+        <div id="slider" hidden>
+          <label for="gap">Maximum above the lowest average <output id="amount" for="gap">$25</output></label>
+          <input type="range" id="gap" value="25" min="0" max="100" step="1" aria-describedby="rounding">
+          <div class="ticks" aria-hidden="true"><span>$0</span><span>$25</span><span>$50</span><span>$75</span><span>$100</span></div>
+        </div>
+        <div id="result" aria-live="polite" aria-atomic="true">
+          <div class="metrics">
+            <p><span>Airport choices kept</span><strong id="kept">1,354</strong> of 2,184</p>
+            <p><span>Next leaders on the list</span><strong id="hits">870</strong> of 882</p>
+            <p><span>New leaders caught</span><strong id="covered">86</strong> of 98</p>
+          </div>
+          <p id="trade">At $25, that’s 472 more choices than keeping only the previous leader. The list missed the next leader 12 times.</p>
+          <h3 id="case">LAS ↔ San Francisco, CA at $25</h3>
+          <div class="cases" id="steps">
+            <div><h4>Q3 → Q4 2025</h4><p>Keep OAK, SFO, SJC</p><strong>SFO included</strong></div>
+            <div><h4>Q4 2025 → Q1 2026</h4><p>Keep OAK, SFO, SJC</p><strong>OAK included</strong></div>
+          </div>
+        </div>
+        <p id="rounding" class="fine">The totals cover all 441 groups twice. Each airport in each list counts once per period. We check the limit before rounding fares to cents. The two examples use the route selected above.</p>
+        <p class="fine"><a href="#compare">Change airports ↑</a> <a id="share-watch" href="#watch-32457-LAS-25" hidden>Link to this setting</a></p>
+      </section>
+      <section id="method">
+        <p class="kicker">04 &nbsp; Method and limits</p>
+        <h2>What counts as a change?</h2>
+        <p>Ignav used 6,307 rows from the U.S. Department of Transportation’s <a href="https://data.transportation.gov/Aviation/Consumer-Airfare-Report-Table-1a-All-U-S-Airport-P/tfrh-tu9e">Domestic Airfare Consumer Report, Table 1a</a>. We started in July 2025, when <a href="https://www.bts.gov/topics/airlines-and-airports/origin-and-destination-survey-data">the federal ticket survey changed</a>, and followed three consecutive quarters through March 2026.</p>
+        <p>We kept airport pairs that averaged at least 50 passengers per day in the quarter. Holding either airport fixed, we grouped alternatives at the other end by DOT city market ID. We required at least two qualifying airports and the same set in all three quarters. Of the 561 groups in our <a href="../">Q1 2026 fare gap study</a>, 441 met those rules.</p>
+        <p>A group changed leaders whenever a different airport had the lowest unrounded mean. There were no ties for first. We counted 45 changes from Q3 to Q4 and 53 from Q4 to Q1. The chart uses the difference between the two lowest averages in the earlier quarter. The simulator checks every airport against that quarter’s minimum.</p>
+        <p>The 441 groups cover 365 distinct pairs of city markets. Some routes contribute to two groups, and each group contributes two observations. The observations overlap. Raising the daily minimum to 100 leaves 308 groups, of which 56 changed leaders at least once.</p>
+        <h3>Can I use these figures to forecast fares?</h3>
+        <p>No. We know in hindsight which airports qualified in all three quarters. DOT publishes historical data with a delay and covers only part of the U.S. market. Season, trip mix, airlines and schedules can all change. The watchlist illustrates coverage in this sample. It cannot predict your savings or the number of API requests you’ll need.</p>
+        <p><a href="https://www.transportation.gov/policy/aviation-policy/air-fare-information-consumers">DOT’s fare averages</a> include first class, taxes and airport fees, and exclude free tickets and extras such as checked bags. All figures are in nominal U.S. dollars.</p>
+        <h3>How to compare a trip today</h3>
+        <p>Start with <a href="https://ignav.com/docs/airports">airports you can reach</a>. Compare the same <a href="https://ignav.com/docs/cheapest-dates">range of travel dates</a>, then add ground travel and bag costs. For a recurring search, <a href="https://ignav.com/docs/solutions/price-tracking-alerts">set up a fare alert</a> and <a href="https://ignav.com/docs/solutions/fare-analytics">store observations over time</a>. Keep those quotes separate from historical averages.</p>
+      </section>
+      <section id="files">
+        <p class="kicker">05 &nbsp; Open data</p>
+        <h2>Download and reproduce</h2>
+        <ul>
+          <li><a href="transitions.csv" download>Changes between quarters <span>CSV · 882 rows ↓</span></a></li>
+          <li><a href="panels.json" download>Fares by quarter <span>JSON · 441 groups ↓</span></a></li>
+          <li><a href="2025-q3.csv" download>DOT · Jul–Sep 2025 <span>CSV · 2,131 pairs ↓</span></a></li>
+          <li><a href="2025-q4.csv" download>DOT · Oct–Dec 2025 <span>CSV · 2,096 pairs ↓</span></a></li>
+          <li><a href="../markets.csv" download>DOT · Jan–Mar 2026 <span>CSV · 2,080 pairs ↓</span></a></li>
+          <li><a href="https://github.com/gusgordon/us-airport-fare-gaps#changes-between-quarters">Source, fields and queries <span>GitHub ↗</span></a></li>
+        </ul>
+        <p class="fine">To cite this dataset, use Ignav (2026). <cite>Changes in U.S. airport fare rankings, Q3 2025 to Q1 2026.</cite> Version 1.1.0.</p>
+        <p class="fine">The federal source data is public domain in the United States. The code and original results use the <a href="https://github.com/gusgordon/us-airport-fare-gaps/blob/main/LICENSE">MIT license</a>. This analysis is independent of DOT.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap">Published by Ignav · 20 December 2026 <a href="#dataset">Back to top ↑</a></footer>
+</body>
+</html>

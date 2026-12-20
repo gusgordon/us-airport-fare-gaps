@@ -15,12 +15,24 @@ Among the 49 comparisons that included all three airports, BWI and DCA each had 
 
 DOT reports the amount people paid each way, combining both travel directions and different cabin classes. Schedule, connections and passenger mix can all affect the result. A historical gap can suggest airports to check. It cannot tell a traveler what they would save today.
 
+## Changes between quarters
+
+[Compare three quarters of airport fares](https://gusgordon.github.io/us-airport-fare-gaps/changes/) · [Download 882 transitions](docs/changes/transitions.csv) · [Try a $5 watchlist](https://gusgordon.github.io/us-airport-fare-gaps/changes/#watch-32457-LAS-5)
+
+Did the same airport keep the lowest average? From July 2025 through March 2026, 441 groups had the same set of qualifying airports in all three quarters. Of those, **85 changed leaders at least once**. The other 356 kept the same leader. Each group supplies two observations. Out of 882, the airport with the lowest average changed 98 times.
+
+The study uses the Q1 extract below plus the same fields for [Q3 2025](https://data.transportation.gov/resource/tfrh-tu9e.csv?$select=year,quarter,citymarketid_1,citymarketid_2,city1,city2,airport_1,airport_2,passengers,fare&year=2025&quarter=3&$order=citymarketid_1,citymarketid_2,airport_1,airport_2&$limit=15000) and [Q4 2025](https://data.transportation.gov/resource/tfrh-tu9e.csv?$select=year,quarter,citymarketid_1,citymarketid_2,city1,city2,airport_1,airport_2,passengers,fare&year=2025&quarter=4&$order=citymarketid_1,citymarketid_2,airport_1,airport_2&$limit=15000). We downloaded all three on December 20, 2026. The periods start with the [July 2025 survey change](https://www.bts.gov/topics/airlines-and-airports/origin-and-destination-survey-data). The identical set rule uses hindsight and favors busier routes. These results describe the sample.
+
+* In [transitions.csv](docs/changes/transitions.csv), `previous_lead_usd` measures the prior gap between the two lowest averages. `next_winners_prior_gap_usd` measures how far the new leader had been above the earlier minimum. `previous_winners_new_gap_usd` measures how far the former leader is above the new minimum. A group can have more than two airports, so the first two figures can differ even when the leader changes.
+* In [panels.json](docs/changes/panels.json), each airport has three `fares` in chronological order, rounded to cents. Each `within` value is the smallest whole-dollar watchlist limit that includes the airport. A zero marks the lowest average. We compute the thresholds on unrounded values.
+
 ## Reproduce it locally
 
 Run the following commands from the repository root with Python 3.10 or newer. The analysis uses the standard library and requires no network or keys.
 
 ```sh
 python3 analyze.py
+python3 changes.py
 python3 -m unittest
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
@@ -48,3 +60,5 @@ U.S. Department of Transportation, Office of Aviation Analysis. [Domestic Airfar
 The federal source data is public domain in the United States as indicated in [DOT’s metadata](https://data.transportation.gov/api/views/tfrh-tu9e.json). The code and original comparison files are available under the [MIT license](LICENSE). DOT did not produce this analysis.
 
 To cite the study, use Ignav (2026). *U.S. airport fare gaps by city market, Q1 2026.* [Version 1.0.0](https://github.com/gusgordon/us-airport-fare-gaps/tree/v1.0.0).
+
+For the three-quarter results, use Ignav (2026). *[Changes in U.S. airport fare rankings, Q3 2025 to Q1 2026](https://gusgordon.github.io/us-airport-fare-gaps/changes/).* Version 1.1.0.
