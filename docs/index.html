@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How much do fares vary across nearby airports? US data for Q1 2026 · Ignav</title>
+  <meta name="description" content="Explore 561 airport comparisons from U.S. DOT data. See which airports had the lowest average fares for your route and download the analysis.">
+  <link rel="canonical" href="https://gusgordon.github.io/us-airport-fare-gaps/">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="explore.js" type="module"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "@id": "https://gusgordon.github.io/us-airport-fare-gaps/#dataset",
+    "name": "U.S. airport fare gaps by city market, Q1 2026",
+    "description": "561 historical comparisons of U.S. each-way fares across airports within the same DOT city market. One endpoint is fixed. Each airport pair averaged at least 50 passengers per day. Derived from DOT Domestic Airfare Consumer Report Table 1a.",
+    "url": "https://gusgordon.github.io/us-airport-fare-gaps/",
+    "creator": {
+      "@type": "Organization",
+      "name": "Ignav",
+      "url": "https://ignav.com/"
+    },
+    "datePublished": "2026-12-20",
+    "temporalCoverage": "2026-01-01/2026-03-31",
+    "spatialCoverage": {
+      "@type": "Place",
+      "name": "United States"
+    },
+    "license": "https://opensource.org/license/mit",
+    "isAccessibleForFree": true,
+    "version": "1.0.0",
+    "isBasedOn": {
+      "@type": "Dataset",
+      "name": "Domestic Airfare Consumer Report, Table 1a",
+      "url": "https://data.transportation.gov/Aviation/Consumer-Airfare-Report-Table-1a-All-U-S-Airport-P/tfrh-tu9e"
+    },
+    "variableMeasured": [
+      "Airport pair mean fare in USD",
+      "Average passengers per day",
+      "Gap in USD between highest and lowest mean fares"
+    ],
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "name": "Comparison summaries",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://gusgordon.github.io/us-airport-fare-gaps/comparisons.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "Detailed comparisons",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://gusgordon.github.io/us-airport-fare-gaps/comparisons.json"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#compare">Skip to comparisons</a>
+  <header class="wrap">
+    <a class="brand" href="https://ignav.com/"><img width="26" height="26" src="mark.svg" alt=""> Ignav</a>
+    <nav aria-label="Study">
+      <a href="#method">Method</a>
+      <a href="#files">Data</a>
+      <a href="https://github.com/gusgordon/us-airport-fare-gaps">GitHub ↗</a>
+    </nav>
+  </header>
+  <main class="wrap" id="dataset">
+    <article>
+      <div class="intro">
+        <div>
+          <p class="kicker">U.S. airfare study <span> / </span> Jan–Mar 2026</p>
+          <h1>How much do fares vary across nearby airports?</h1>
+          <p class="lead">The median gap was <strong>$43.26 each way</strong> across 561 comparisons. We held one airport fixed and compared average fares to airports serving the same area.</p>
+        </div>
+        <figure class="story">
+          <figcaption>Same three airports, different order</figcaption>
+          <svg viewBox="0 0 344 196" role="img" aria-labelledby="chart-title chart-desc">
+            <title id="chart-title">Washington area airport rankings by average fare</title>
+            <desc id="chart-desc">DCA ranked lowest with Boston and highest with Seattle. BWI ranked highest with Boston and lowest with Seattle. IAD ranked second both times.</desc>
+            <text x="0" y="19">With Boston</text><text x="344" y="19" text-anchor="end">With Seattle</text>
+            <path d="M103 55 C170 55 174 151 241 151" class="line dca"/>
+            <path d="M103 103 H241" class="line iad"/>
+            <path d="M103 151 C170 151 174 55 241 55" class="line halo"/>
+            <path d="M103 151 C170 151 174 55 241 55" class="line bwi"/>
+            <g class="dca">
+              <circle cx="103" cy="55" r="5"/><circle cx="241" cy="151" r="5"/>
+              <text x="0" y="60">DCA</text><text x="344" y="156" text-anchor="end">DCA</text>
+            </g>
+            <g class="iad">
+              <circle cx="103" cy="103" r="5"/><circle cx="241" cy="103" r="5"/>
+              <text x="0" y="108">IAD</text><text x="344" y="108" text-anchor="end">IAD</text>
+            </g>
+            <g class="bwi">
+              <circle cx="103" cy="151" r="5"/><circle cx="241" cy="55" r="5"/>
+              <text x="0" y="156">BWI</text><text x="344" y="60" text-anchor="end">BWI</text>
+            </g>
+            <g class="prices">
+              <text x="45" y="60">$170</text><text x="45" y="108">$190</text><text x="45" y="156">$219</text>
+              <text x="259" y="60">$294</text><text x="259" y="108">$316</text><text x="259" y="156">$353</text>
+            </g>
+          </svg>
+          <p>Washington, DC area · Each column ranks the three averages from lowest to highest, rounded to dollars.</p>
+        </figure>
+      </div>
+      <section id="compare" aria-labelledby="chooser">
+        <div class="topline">
+          <h2 id="chooser">Compare airports</h2>
+          <span class="stamp">Historical fares · USD</span>
+        </div>
+        <p id="intro">Choose a metro area and the airport at the other end of the trip. Each route averaged at least 50 passengers per day.</p>
+        <div id="controls" class="controls" hidden>
+          <label>Compare airports around<select id="metro"></select></label>
+          <label>Hold this airport fixed<select id="fixed"></select></label>
+        </div>
+        <div id="load" role="status"></div>
+        <noscript><p>Enable JavaScript for other markets or <a href="comparisons.csv">download all comparisons</a>.</p></noscript>
+        <div id="summary" aria-live="polite" aria-atomic="true">
+          <h3 id="group-title">BOS ↔ Washington, DC</h3>
+          <p id="group-gap"><strong>$48.48</strong> between DCA and BWI</p>
+        </div>
+        <table class="fares">
+          <caption class="sr">Airports ordered by historical average fare. Bars start at zero.</caption>
+          <thead><tr><th scope="col">Airport</th><th scope="col">Each-way average</th><th scope="col">People/day</th></tr></thead>
+          <tbody id="routes">
+            <tr><th scope="row">DCA</th><td><span class="bar" style="width:77.85%"></span><b>$170.38</b></td><td>2,450.4</td></tr>
+            <tr><th scope="row">IAD</th><td><span class="bar" style="width:86.87%"></span><b>$190.12</b></td><td>451.1</td></tr>
+            <tr><th scope="row">BWI</th><td><span class="bar" style="width:100%"></span><b>$218.86</b></td><td>653.7</td></tr>
+          </tbody>
+        </table>
+        <p class="fine">DOT averages combine both directions and cabin classes. We calculate the gap before rounding to cents. Bars start at zero and scale to this comparison.</p>
+        <div id="check">
+          <h3>Check a travel date</h3>
+          <p id="live-note">Reprice each route in the <a href="https://ignav.com/playground">Ignav Playground</a>. A historical average can’t tell you what a ticket costs today.</p>
+          <div class="out" id="out"></div>
+          <p class="fine" id="share" hidden><a id="permalink" href="#compare">Link to this comparison</a></p>
+        </div>
+      </section>
+      <div class="columns">
+        <section aria-labelledby="takeaway">
+          <p class="kicker">01 &nbsp; Findings</p>
+          <h2 id="takeaway">Which DC airport cost less?</h2>
+          <p>For trips between Boston and the Washington area, Reagan National (DCA) averaged $170.38. Baltimore/Washington (BWI) averaged $218.86. With Seattle at the other end, BWI had the lowest average, at $294.04, and DCA had the highest, at $352.83.</p>
+          <p>All three Washington airports met the volume cutoff for 49 fixed airports. BWI had the lowest fare average in 20 of those comparisons, DCA in 20 and Dulles (IAD) in 9.</p>
+          <p>Across the full study, <strong>253 of 561 comparisons</strong> had a gap of $50 or more. In 80, it reached $100. Those gaps can reflect different cabins, airlines and connecting flights. Ground travel may erase a difference in ticket price.</p>
+        </section>
+        <section aria-labelledby="sensitivity">
+          <p class="kicker">02 &nbsp; Sensitivity</p>
+          <h2 id="sensitivity">Does the cutoff matter?</h2>
+          <p>Yes. Raising the minimum removes quieter routes. It can also leave fewer airports to compare in a market.</p>
+          <table class="stats">
+            <caption class="sr">Median gap by minimum daily passengers per airport pair</caption>
+            <thead><tr><th scope="col">Min. people/day</th><th scope="col">Groups</th><th scope="col">Median gap</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">10</th><td>682</td><td>$53.90</td></tr>
+              <tr><th scope="row">25</th><td>644</td><td>$48.21</td></tr>
+              <tr class="focus"><th scope="row">50 <small>Study</small></th><td>561</td><td>$43.26</td></tr>
+              <tr><th scope="row">100</th><td>390</td><td>$41.26</td></tr>
+              <tr><th scope="row">200</th><td>225</td><td>$35.78</td></tr>
+            </tbody>
+          </table>
+          <p class="fine">Each row represents a different mix of markets. These numbers don’t establish that traffic caused the gaps.</p>
+        </section>
+      </div>
+      <section id="method">
+        <p class="kicker">03 &nbsp; Method</p>
+        <h2>How we measured the gap</h2>
+        <p>Ignav analyzed the U.S. Department of Transportation’s <a href="https://data.transportation.gov/Aviation/Consumer-Airfare-Report-Table-1a-All-U-S-Airport-P/tfrh-tu9e">Domestic Airfare Consumer Report, Table 1a</a>. The first quarter of 2026 contained 2,080 distinct airport pairs. We kept the 1,479 pairs with at least 50 passengers per day, using the values in the file.</p>
+        <p>For each airport, we grouped the options at the other end by DOT city market ID. Where at least two options remained, we subtracted the lowest mean from the highest. Each comparison contributes once to the median. A route can appear in groups at either end, so the 561 comparisons overlap and cover 462 distinct pairs of city markets.</p>
+        <p><a href="https://www.transportation.gov/policy/aviation-policy/air-fare-information-consumers">DOT’s fare definition</a> includes taxes, airport fees and premium tickets. It excludes free tickets and extras such as checked bags. These are historical paid fares and cannot establish today’s availability or the savings from switching airports.</p>
+        <h3>Using the data in a flight search</h3>
+        <p>Use <a href="https://ignav.com/docs/airports">individual airport codes</a> for comparisons. For each airport, request the same <a href="https://ignav.com/docs/cheapest-dates">date range</a> and <a href="https://ignav.com/docs/filtering">baggage and stop limits</a>. Check the <a href="https://ignav.com/docs/search">specific itinerary</a> before calculating a trip budget. Store new quotes separately from this data. See <a href="https://ignav.com/docs/solutions/fare-analytics">how to record fare observations in Python</a>.</p>
+      </section>
+      <section id="files">
+        <p class="kicker">04 &nbsp; Open data</p>
+        <h2>Download and reproduce</h2>
+        <ul>
+          <li><a href="comparisons.csv" download>Comparison summaries <span>CSV · 561 groups ↓</span></a></li>
+          <li><a href="comparisons.json" download>Airport details <span>JSON · 561 groups ↓</span></a></li>
+          <li><a href="markets.csv" download>DOT source extract <span>CSV · 2,080 pairs ↓</span></a></li>
+          <li><a href="https://nbviewer.org/github/gusgordon/us-airport-fare-gaps/blob/main/airports.ipynb">Reproduce the results <span>SQL notebook ↗</span></a></li>
+          <li><a href="https://github.com/gusgordon/us-airport-fare-gaps#source-and-reuse">Query and source code <span>GitHub ↗</span></a></li>
+        </ul>
+        <p class="fine">U.S. government source data is public domain in the United States. The original code and comparison files are available under the <a href="https://github.com/gusgordon/us-airport-fare-gaps/blob/main/LICENSE">MIT license</a>.</p>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap">Published by Ignav · 20 December 2026 <a href="#dataset">Back to top ↑</a></footer>
+</body>
+</html>

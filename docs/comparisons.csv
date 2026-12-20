@@ -1,0 +1,562 @@
+fixed_airport,other_city_market_id,other_market,airports_by_mean_fare,lowest_mean_usd,highest_mean_usd,gap_usd
+ABQ,30194,"Dallas/Fort Worth, TX",DAL DFW,250.33,266.96,16.62
+ABQ,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,300.48,342.73,42.25
+ABQ,30977,"Chicago, IL",MDW ORD,279.68,295.23,15.55
+ABQ,31453,"Houston, TX",HOU IAH,291.40,321.95,30.55
+ABQ,32457,"San Francisco, CA (Metropolitan Area)",OAK SJC SFO,267.42,288.03,20.61
+ABQ,32575,"Los Angeles, CA (Metropolitan Area)",BUR LAX SNA ONT,238.16,282.45,44.29
+ALB,30852,"Washington, DC (Metropolitan Area)",IAD DCA BWI,251.98,258.94,6.96
+ALB,32467,"Miami, FL (Metropolitan Area)",FLL MIA,219.77,292.23,72.46
+ALB,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,132.68,268.59,135.91
+ASE,31703,"New York City, NY (Metropolitan Area)",LGA EWR,571.02,573.24,2.23
+ATL,30194,"Dallas/Fort Worth, TX",DFW DAL,237.77,259.06,21.29
+ATL,30721,"Boston, MA (Metropolitan Area)",BOS PVD,268.84,380.10,111.26
+ATL,30852,"Washington, DC (Metropolitan Area)",BWI IAD DCA,212.10,234.87,22.77
+ATL,30977,"Chicago, IL",MDW ORD,188.75,222.89,34.14
+ATL,31453,"Houston, TX",IAH HOU,210.91,231.26,20.35
+ATL,31703,"New York City, NY (Metropolitan Area)",JFK EWR LGA HPN,168.00,283.57,115.57
+ATL,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,262.35,500.95,238.61
+ATL,32467,"Miami, FL (Metropolitan Area)",FLL MIA,167.03,202.74,35.70
+ATL,32575,"Los Angeles, CA (Metropolitan Area)",LGB LAX ONT BUR SNA,252.95,539.35,286.40
+AUS,30194,"Dallas/Fort Worth, TX",DAL DFW,227.30,289.06,61.75
+AUS,30721,"Boston, MA (Metropolitan Area)",PVD BOS,267.64,268.29,0.65
+AUS,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,290.72,396.63,105.92
+AUS,30977,"Chicago, IL",MDW ORD,225.36,242.97,17.61
+AUS,31703,"New York City, NY (Metropolitan Area)",LGA EWR JFK,256.83,316.70,59.86
+AUS,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,222.18,317.14,94.96
+AUS,32467,"Miami, FL (Metropolitan Area)",FLL MIA,182.41,223.05,40.64
+AUS,32575,"Los Angeles, CA (Metropolitan Area)",LGB ONT BUR LAX SNA,262.37,325.16,62.79
+AVL,31703,"New York City, NY (Metropolitan Area)",EWR LGA,177.21,210.55,33.34
+BDL,30852,"Washington, DC (Metropolitan Area)",IAD DCA BWI,241.64,259.33,17.70
+BDL,30977,"Chicago, IL",MDW ORD,278.79,289.83,11.04
+BDL,32467,"Miami, FL (Metropolitan Area)",FLL MIA,216.52,263.93,47.41
+BDL,32575,"Los Angeles, CA (Metropolitan Area)",LAX SNA,314.29,406.71,92.42
+BGR,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,121.45,150.21,28.77
+BHM,30194,"Dallas/Fort Worth, TX",DAL DFW,282.31,324.09,41.78
+BHM,30852,"Washington, DC (Metropolitan Area)",BWI DCA,264.97,321.81,56.84
+BHM,30977,"Chicago, IL",MDW ORD,276.36,293.19,16.83
+BHM,31453,"Houston, TX",HOU IAH,271.96,316.55,44.59
+BHM,32467,"Miami, FL (Metropolitan Area)",MIA FLL,316.45,323.59,7.13
+BNA,30194,"Dallas/Fort Worth, TX",DAL DFW,270.58,274.03,3.46
+BNA,30721,"Boston, MA (Metropolitan Area)",BOS PVD,215.03,270.43,55.41
+BNA,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,250.70,289.34,38.64
+BNA,30977,"Chicago, IL",MDW ORD,229.30,240.10,10.80
+BNA,31453,"Houston, TX",HOU IAH,279.90,295.67,15.76
+BNA,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,170.43,210.24,39.81
+BNA,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,259.74,347.31,87.57
+BNA,32467,"Miami, FL (Metropolitan Area)",FLL MIA,221.96,266.75,44.79
+BNA,32575,"Los Angeles, CA (Metropolitan Area)",BUR ONT SNA LGB LAX,279.16,390.48,111.32
+BNA,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,93.77,217.38,123.61
+BOI,32457,"San Francisco, CA (Metropolitan Area)",OAK SJC SFO,179.34,230.07,50.72
+BOI,32575,"Los Angeles, CA (Metropolitan Area)",BUR SNA ONT LAX,178.18,221.52,43.33
+BOS,30194,"Dallas/Fort Worth, TX",DAL DFW,220.73,288.57,67.84
+BOS,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,170.38,218.86,48.48
+BOS,30977,"Chicago, IL",MDW ORD,152.55,171.48,18.93
+BOS,31453,"Houston, TX",HOU IAH,239.52,293.69,54.17
+BOS,31703,"New York City, NY (Metropolitan Area)",JFK EWR LGA,171.59,268.03,96.44
+BOS,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,347.46,412.23,64.77
+BOS,32467,"Miami, FL (Metropolitan Area)",FLL MIA,224.32,264.54,40.22
+BOS,32575,"Los Angeles, CA (Metropolitan Area)",ONT SNA LAX,299.04,345.59,46.55
+BTV,30852,"Washington, DC (Metropolitan Area)",DCA IAD,255.36,267.59,12.24
+BUF,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,213.71,255.87,42.16
+BUF,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,141.89,208.55,66.66
+BUF,32467,"Miami, FL (Metropolitan Area)",FLL MIA,216.97,227.49,10.52
+BUR,30194,"Dallas/Fort Worth, TX",DAL DFW,266.57,343.69,77.12
+BUR,30977,"Chicago, IL",ORD MDW,217.53,244.89,27.35
+BUR,32457,"San Francisco, CA (Metropolitan Area)",SFO OAK SJC,188.71,226.90,38.19
+BWI,30194,"Dallas/Fort Worth, TX",DFW DAL,232.21,247.11,14.90
+BWI,30721,"Boston, MA (Metropolitan Area)",BOS MHT PVD,218.86,268.31,49.45
+BWI,30977,"Chicago, IL",MDW ORD,202.84,205.10,2.25
+BWI,31453,"Houston, TX",IAH HOU,189.60,239.25,49.65
+BWI,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,315.60,355.74,40.14
+BWI,32467,"Miami, FL (Metropolitan Area)",FLL MIA,214.09,220.69,6.61
+BWI,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,283.50,355.87,72.37
+BZN,30466,"Phoenix, AZ",AZA PHX,107.21,238.99,131.78
+BZN,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,377.49,407.61,30.12
+BZN,32575,"Los Angeles, CA (Metropolitan Area)",SNA LAX,261.30,298.83,37.53
+CAE,30852,"Washington, DC (Metropolitan Area)",DCA IAD,246.52,264.59,18.07
+CAE,31703,"New York City, NY (Metropolitan Area)",LGA EWR,231.39,274.34,42.95
+CHS,30194,"Dallas/Fort Worth, TX",DAL DFW,237.35,300.47,63.12
+CHS,30721,"Boston, MA (Metropolitan Area)",PVD BOS,149.38,217.98,68.60
+CHS,30852,"Washington, DC (Metropolitan Area)",IAD BWI DCA,235.95,247.37,11.42
+CHS,30977,"Chicago, IL",MDW ORD,260.78,270.84,10.06
+CHS,31703,"New York City, NY (Metropolitan Area)",ISP HPN JFK EWR LGA,121.57,211.73,90.16
+CHS,32467,"Miami, FL (Metropolitan Area)",FLL MIA,146.73,241.48,94.75
+CID,30466,"Phoenix, AZ",AZA PHX,133.97,293.90,159.94
+CLE,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,234.61,249.87,15.26
+CLE,30977,"Chicago, IL",MDW ORD,215.12,227.37,12.26
+CLE,31453,"Houston, TX",HOU IAH,225.69,284.73,59.04
+CLE,31703,"New York City, NY (Metropolitan Area)",JFK EWR LGA,182.52,188.82,6.30
+CLE,32467,"Miami, FL (Metropolitan Area)",FLL MIA,199.52,232.22,32.70
+CLE,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,312.07,374.34,62.27
+CLT,30194,"Dallas/Fort Worth, TX",DAL DFW,224.43,324.75,100.32
+CLT,30647,"Cleveland, OH (Metropolitan Area)",CLE CAK,330.98,350.00,19.02
+CLT,30721,"Boston, MA (Metropolitan Area)",BOS PVD MHT,290.41,317.17,26.76
+CLT,30852,"Washington, DC (Metropolitan Area)",BWI IAD DCA,228.10,258.54,30.43
+CLT,30977,"Chicago, IL",MDW ORD,186.68,214.12,27.44
+CLT,31703,"New York City, NY (Metropolitan Area)",EWR JFK LGA HPN,196.17,338.15,141.99
+CLT,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,290.75,461.82,171.07
+CLT,32467,"Miami, FL (Metropolitan Area)",FLL MIA,202.74,264.31,61.57
+CLT,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,350.62,426.65,76.03
+CMH,30194,"Dallas/Fort Worth, TX",DAL DFW,262.61,320.36,57.75
+CMH,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,217.71,254.29,36.58
+CMH,30977,"Chicago, IL",MDW ORD,234.09,252.86,18.77
+CMH,31453,"Houston, TX",HOU IAH,307.25,350.38,43.13
+CMH,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,217.48,256.11,38.63
+CMH,32467,"Miami, FL (Metropolitan Area)",FLL MIA,205.10,284.60,79.49
+CMH,32575,"Los Angeles, CA (Metropolitan Area)",LAX ONT SNA,296.00,358.71,62.70
+COS,30194,"Dallas/Fort Worth, TX",DAL DFW,233.42,271.46,38.04
+COS,32575,"Los Angeles, CA (Metropolitan Area)",SNA LAX,201.20,280.26,79.06
+CVG,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,202.09,244.67,42.58
+CVG,31703,"New York City, NY (Metropolitan Area)",JFK EWR LGA,219.40,337.76,118.36
+CVG,32467,"Miami, FL (Metropolitan Area)",FLL MIA,216.10,238.40,22.30
+CVG,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,351.84,377.65,25.81
+CVG,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,111.50,200.70,89.20
+DAB,30721,"Boston, MA (Metropolitan Area)",PVD BOS,141.82,187.54,45.72
+DAB,31703,"New York City, NY (Metropolitan Area)",HPN JFK,129.71,156.77,27.06
+DAL,30852,"Washington, DC (Metropolitan Area)",DCA BWI,219.34,247.11,27.77
+DAL,30977,"Chicago, IL",ORD MDW,172.11,200.76,28.65
+DAL,32457,"San Francisco, CA (Metropolitan Area)",SFO OAK SJC,230.72,312.19,81.46
+DAL,32467,"Miami, FL (Metropolitan Area)",FLL MIA,214.91,262.49,47.58
+DAL,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX LGB BUR SNA,228.66,291.84,63.18
+DAY,30852,"Washington, DC (Metropolitan Area)",IAD DCA,252.06,305.86,53.80
+DCA,30194,"Dallas/Fort Worth, TX",DAL DFW,219.34,290.39,71.05
+DCA,30721,"Boston, MA (Metropolitan Area)",BOS PVD MHT,170.38,237.52,67.14
+DCA,30977,"Chicago, IL",MDW ORD,226.93,251.44,24.51
+DCA,31453,"Houston, TX",HOU IAH,287.12,340.83,53.71
+DCA,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR HPN,160.38,377.75,217.37
+DCA,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,292.98,406.14,113.16
+DCA,32467,"Miami, FL (Metropolitan Area)",FLL MIA,192.73,268.19,75.46
+DCA,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,325.76,410.42,84.66
+DEN,30194,"Dallas/Fort Worth, TX",DAL DFW,184.79,204.59,19.80
+DEN,30721,"Boston, MA (Metropolitan Area)",BOS PVD,245.52,285.06,39.54
+DEN,30852,"Washington, DC (Metropolitan Area)",DCA BWI IAD,227.98,311.65,83.68
+DEN,30977,"Chicago, IL",MDW ORD,187.47,217.27,29.80
+DEN,31453,"Houston, TX",HOU IAH,209.15,237.86,28.71
+DEN,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,229.86,294.12,64.27
+DEN,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,241.36,305.28,63.92
+DEN,32467,"Miami, FL (Metropolitan Area)",MIA FLL,254.02,323.13,69.12
+DEN,32575,"Los Angeles, CA (Metropolitan Area)",ONT LGB LAX SNA BUR,194.19,251.33,57.13
+DFW,30721,"Boston, MA (Metropolitan Area)",BOS PVD,288.57,323.22,34.65
+DFW,30852,"Washington, DC (Metropolitan Area)",BWI IAD DCA,232.21,290.39,58.18
+DFW,30977,"Chicago, IL",MDW ORD,132.95,236.63,103.68
+DFW,31453,"Houston, TX",IAH HOU,236.37,243.13,6.76
+DFW,31703,"New York City, NY (Metropolitan Area)",EWR LGA JFK,253.44,291.27,37.83
+DFW,32457,"San Francisco, CA (Metropolitan Area)",SFO SJC,284.58,384.84,100.26
+DFW,32467,"Miami, FL (Metropolitan Area)",FLL MIA,212.47,319.96,107.49
+DFW,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX BUR SNA,247.17,399.43,152.26
+DSM,30466,"Phoenix, AZ",AZA PHX,141.25,261.92,120.67
+DSM,32467,"Miami, FL (Metropolitan Area)",FLL MIA,218.91,323.32,104.41
+DSM,32575,"Los Angeles, CA (Metropolitan Area)",SNA LAX,187.52,268.86,81.34
+DSM,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,140.70,318.74,178.05
+DTW,30194,"Dallas/Fort Worth, TX",DAL DFW,240.65,313.16,72.51
+DTW,30721,"Boston, MA (Metropolitan Area)",BOS PVD,251.07,352.60,101.53
+DTW,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,226.46,236.06,9.60
+DTW,30977,"Chicago, IL",MDW ORD,249.00,269.88,20.88
+DTW,31453,"Houston, TX",IAH HOU,228.75,240.14,11.39
+DTW,31703,"New York City, NY (Metropolitan Area)",EWR LGA JFK HPN,178.38,288.97,110.59
+DTW,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,378.41,439.49,61.08
+DTW,32467,"Miami, FL (Metropolitan Area)",FLL MIA,234.31,249.25,14.94
+DTW,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,356.65,494.67,138.01
+ECP,30194,"Dallas/Fort Worth, TX",DAL DFW,272.40,307.21,34.81
+ECP,30977,"Chicago, IL",MDW ORD,218.46,253.34,34.88
+EGE,31703,"New York City, NY (Metropolitan Area)",EWR JFK,510.02,553.29,43.26
+ELP,30194,"Dallas/Fort Worth, TX",DAL DFW,246.80,275.42,28.62
+ELP,30977,"Chicago, IL",MDW ORD,249.71,292.76,43.05
+ELP,31453,"Houston, TX",HOU IAH,254.21,285.09,30.88
+ELP,32575,"Los Angeles, CA (Metropolitan Area)",SNA LAX ONT,241.32,259.69,18.38
+EUG,30466,"Phoenix, AZ",AZA PHX,110.89,256.17,145.28
+EUG,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,205.88,227.11,21.24
+EUG,32575,"Los Angeles, CA (Metropolitan Area)",BUR LAX SNA,187.87,230.67,42.80
+EWR,30852,"Washington, DC (Metropolitan Area)",IAD DCA,205.39,213.14,7.75
+EWR,32467,"Miami, FL (Metropolitan Area)",FLL MIA,222.41,261.93,39.52
+EWR,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,322.36,422.53,100.17
+EYW,30852,"Washington, DC (Metropolitan Area)",DCA IAD,307.34,310.22,2.87
+EYW,31703,"New York City, NY (Metropolitan Area)",EWR LGA,336.63,354.85,18.22
+FAR,30466,"Phoenix, AZ",AZA PHX,151.20,364.44,213.24
+FLL,30194,"Dallas/Fort Worth, TX",DFW DAL,212.47,214.91,2.44
+FLL,30647,"Cleveland, OH (Metropolitan Area)",CAK CLE,132.95,199.52,66.58
+FLL,30721,"Boston, MA (Metropolitan Area)",MHT PVD BOS,206.36,224.32,17.96
+FLL,30852,"Washington, DC (Metropolitan Area)",DCA BWI IAD,192.73,236.51,43.78
+FLL,30977,"Chicago, IL",ORD MDW,216.47,243.24,26.77
+FLL,31453,"Houston, TX",IAH HOU,214.11,241.52,27.41
+FLL,31703,"New York City, NY (Metropolitan Area)",ISP LGA JFK EWR HPN,211.65,243.10,31.45
+FLL,32575,"Los Angeles, CA (Metropolitan Area)",LAX ONT SNA,342.69,457.30,114.61
+FSD,30466,"Phoenix, AZ",AZA PHX,130.29,298.31,168.02
+GEG,30466,"Phoenix, AZ",AZA PHX,101.17,260.45,159.28
+GEG,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,181.00,235.56,54.56
+GEG,32575,"Los Angeles, CA (Metropolitan Area)",LAX SNA BUR ONT,223.10,262.93,39.83
+GRR,30466,"Phoenix, AZ",AZA PHX,156.34,327.37,171.03
+GRR,31703,"New York City, NY (Metropolitan Area)",EWR LGA,258.85,343.48,84.63
+GRR,32467,"Miami, FL (Metropolitan Area)",FLL MIA,213.47,300.87,87.40
+GRR,32575,"Los Angeles, CA (Metropolitan Area)",SNA LAX,361.71,371.83,10.12
+GRR,33195,"Tampa, FL (Metropolitan Area)",LAL PIE TPA,101.94,262.87,160.93
+GSO,31703,"New York City, NY (Metropolitan Area)",LGA EWR,205.99,241.65,35.66
+GSP,30852,"Washington, DC (Metropolitan Area)",DCA BWI IAD,207.09,231.87,24.78
+GSP,31703,"New York City, NY (Metropolitan Area)",LGA EWR,225.28,243.29,18.01
+GSP,32467,"Miami, FL (Metropolitan Area)",FLL MIA,177.55,298.04,120.49
+HOU,30194,"Dallas/Fort Worth, TX",DAL DFW,231.67,243.13,11.47
+HOU,30852,"Washington, DC (Metropolitan Area)",BWI DCA,239.25,287.12,47.88
+HOU,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,265.08,294.99,29.91
+HOU,32467,"Miami, FL (Metropolitan Area)",FLL MIA,241.52,261.11,19.59
+HOU,32575,"Los Angeles, CA (Metropolitan Area)",LAX LGB SNA BUR ONT,221.85,300.41,78.56
+HPN,32467,"Miami, FL (Metropolitan Area)",FLL MIA,243.10,276.62,33.53
+HRL,31453,"Houston, TX",HOU IAH,180.02,188.67,8.65
+HSV,30852,"Washington, DC (Metropolitan Area)",IAD DCA,305.84,328.93,23.09
+HVN,33195,"Tampa, FL (Metropolitan Area)",LAL TPA,105.54,117.79,12.25
+IAD,30721,"Boston, MA (Metropolitan Area)",BOS MHT,190.12,197.90,7.78
+IAD,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,171.40,205.39,33.99
+IAD,32467,"Miami, FL (Metropolitan Area)",FLL MIA,236.51,252.14,15.63
+IAD,32575,"Los Angeles, CA (Metropolitan Area)",LAX SNA,371.39,427.28,55.89
+IAH,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,189.60,341.56,151.96
+IAH,30977,"Chicago, IL",MDW ORD,146.07,220.42,74.35
+IAH,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,266.31,297.95,31.64
+IAH,32467,"Miami, FL (Metropolitan Area)",FLL MIA,214.11,233.62,19.51
+IAH,32575,"Los Angeles, CA (Metropolitan Area)",LAX ONT SNA,254.45,327.27,72.82
+ILM,31703,"New York City, NY (Metropolitan Area)",LGA EWR,203.54,251.52,47.99
+IND,30194,"Dallas/Fort Worth, TX",DAL DFW,262.45,291.10,28.65
+IND,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,234.43,268.28,33.85
+IND,31453,"Houston, TX",HOU IAH,277.93,328.04,50.12
+IND,31703,"New York City, NY (Metropolitan Area)",JFK EWR LGA,208.24,223.17,14.93
+IND,32457,"San Francisco, CA (Metropolitan Area)",SFO SJC,325.23,365.44,40.22
+IND,32467,"Miami, FL (Metropolitan Area)",FLL MIA,216.24,318.08,101.84
+IND,32575,"Los Angeles, CA (Metropolitan Area)",ONT SNA LAX,326.84,364.94,38.10
+IND,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,128.81,248.22,119.41
+JAC,31703,"New York City, NY (Metropolitan Area)",LGA EWR,436.56,609.64,173.08
+JAX,30194,"Dallas/Fort Worth, TX",DAL DFW,238.65,318.63,79.98
+JAX,30721,"Boston, MA (Metropolitan Area)",PVD BOS,193.51,216.11,22.61
+JAX,30852,"Washington, DC (Metropolitan Area)",IAD DCA BWI,235.04,284.97,49.93
+JAX,30977,"Chicago, IL",MDW ORD,244.43,277.87,33.44
+JAX,31453,"Houston, TX",HOU IAH,278.35,307.70,29.35
+JAX,31703,"New York City, NY (Metropolitan Area)",HPN JFK EWR LGA,142.03,269.99,127.95
+JAX,32467,"Miami, FL (Metropolitan Area)",FLL MIA,206.70,342.66,135.96
+JAX,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,352.15,420.66,68.51
+JFK,30852,"Washington, DC (Metropolitan Area)",DCA IAD,160.38,171.40,11.02
+JFK,32467,"Miami, FL (Metropolitan Area)",FLL MIA,216.61,242.99,26.37
+JFK,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,262.61,565.44,302.83
+LAS,30194,"Dallas/Fort Worth, TX",DAL DFW,243.67,261.86,18.18
+LAS,30647,"Cleveland, OH (Metropolitan Area)",CAK CLE,208.39,242.93,34.54
+LAS,30721,"Boston, MA (Metropolitan Area)",PVD BOS,317.25,341.48,24.23
+LAS,30852,"Washington, DC (Metropolitan Area)",DCA BWI IAD,341.64,427.82,86.18
+LAS,30977,"Chicago, IL",MDW ORD,228.86,266.91,38.05
+LAS,31453,"Houston, TX",HOU IAH,247.07,259.37,12.31
+LAS,31703,"New York City, NY (Metropolitan Area)",LGA EWR JFK,283.75,380.41,96.67
+LAS,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,188.58,216.40,27.81
+LAS,32467,"Miami, FL (Metropolitan Area)",FLL MIA,307.11,412.97,105.86
+LAS,32575,"Los Angeles, CA (Metropolitan Area)",LAX LGB SNA ONT BUR,143.77,176.55,32.79
+LAX,30194,"Dallas/Fort Worth, TX",DAL DFW,228.85,271.24,42.40
+LAX,30721,"Boston, MA (Metropolitan Area)",PVD BOS,283.23,345.59,62.36
+LAX,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,341.56,371.39,29.83
+LAX,30977,"Chicago, IL",MDW ORD,270.61,320.17,49.55
+LAX,31453,"Houston, TX",HOU IAH,221.85,254.45,32.60
+LAX,31703,"New York City, NY (Metropolitan Area)",LGA EWR JFK,276.60,508.31,231.71
+LAX,32457,"San Francisco, CA (Metropolitan Area)",SFO OAK SJC,172.46,210.71,38.25
+LAX,32467,"Miami, FL (Metropolitan Area)",FLL MIA,342.69,483.48,140.79
+LBB,30194,"Dallas/Fort Worth, TX",DAL DFW,229.86,271.85,42.00
+LBB,31453,"Houston, TX",HOU IAH,235.04,254.04,19.00
+LGA,30194,"Dallas/Fort Worth, TX",DAL DFW,226.33,277.89,51.56
+LGA,30852,"Washington, DC (Metropolitan Area)",IAD DCA,185.27,191.23,5.96
+LGA,30977,"Chicago, IL",MDW ORD,170.74,193.80,23.06
+LGA,31453,"Houston, TX",HOU IAH,231.33,269.59,38.26
+LGA,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,276.86,286.48,9.62
+LGA,32467,"Miami, FL (Metropolitan Area)",FLL MIA,213.12,264.28,51.16
+LGA,32575,"Los Angeles, CA (Metropolitan Area)",ONT BUR LAX SNA,224.89,331.93,107.05
+LGB,32457,"San Francisco, CA (Metropolitan Area)",SJC OAK,173.13,193.31,20.17
+LIT,30194,"Dallas/Fort Worth, TX",DAL DFW,223.15,258.41,35.26
+MAF,30194,"Dallas/Fort Worth, TX",DAL DFW,261.41,298.04,36.63
+MAF,31453,"Houston, TX",HOU IAH,274.32,347.85,73.52
+MCI,30194,"Dallas/Fort Worth, TX",DAL DFW,237.44,257.79,20.35
+MCI,30852,"Washington, DC (Metropolitan Area)",DCA BWI IAD,264.69,317.15,52.47
+MCI,30977,"Chicago, IL",MDW ORD,250.38,266.79,16.41
+MCI,31453,"Houston, TX",HOU IAH,273.88,308.99,35.11
+MCI,31703,"New York City, NY (Metropolitan Area)",LGA EWR,329.68,360.89,31.21
+MCI,32457,"San Francisco, CA (Metropolitan Area)",OAK SJC SFO,284.41,349.51,65.10
+MCI,32467,"Miami, FL (Metropolitan Area)",FLL MIA,249.22,290.29,41.08
+MCI,32575,"Los Angeles, CA (Metropolitan Area)",BUR ONT SNA LAX,257.31,346.15,88.84
+MCI,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,99.53,259.69,160.17
+MCO,30194,"Dallas/Fort Worth, TX",DAL DFW,231.51,244.25,12.74
+MCO,30647,"Cleveland, OH (Metropolitan Area)",CAK CLE,151.66,182.37,30.71
+MCO,30721,"Boston, MA (Metropolitan Area)",PVD MHT BOS,196.15,212.65,16.50
+MCO,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,184.10,210.15,26.05
+MCO,30977,"Chicago, IL",MDW ORD,206.67,216.07,9.40
+MCO,31453,"Houston, TX",IAH HOU,213.48,240.97,27.49
+MCO,31703,"New York City, NY (Metropolitan Area)",SWF JFK LGA ISP EWR HPN,133.73,219.74,86.01
+MCO,32457,"San Francisco, CA (Metropolitan Area)",OAK SJC SFO,275.50,370.03,94.53
+MCO,32467,"Miami, FL (Metropolitan Area)",FLL MIA,111.60,199.60,88.00
+MCO,32575,"Los Angeles, CA (Metropolitan Area)",LGB ONT LAX SNA,263.42,381.75,118.33
+MDW,30194,"Dallas/Fort Worth, TX",DFW DAL,132.95,200.76,67.81
+MDW,30852,"Washington, DC (Metropolitan Area)",BWI DCA,202.84,226.93,24.09
+MDW,31453,"Houston, TX",IAH HOU,146.07,213.01,66.94
+MDW,32457,"San Francisco, CA (Metropolitan Area)",SFO OAK SJC,236.67,307.43,70.76
+MDW,32467,"Miami, FL (Metropolitan Area)",MIA FLL,202.41,243.24,40.83
+MDW,32575,"Los Angeles, CA (Metropolitan Area)",BUR SNA LAX ONT,244.89,344.97,100.09
+MEM,30194,"Dallas/Fort Worth, TX",DAL DFW,224.31,280.93,56.62
+MEM,30852,"Washington, DC (Metropolitan Area)",BWI DCA,257.18,313.14,55.96
+MEM,30977,"Chicago, IL",MDW ORD,224.95,265.84,40.90
+MEM,31453,"Houston, TX",HOU IAH,224.53,265.04,40.52
+MEM,31703,"New York City, NY (Metropolitan Area)",LGA EWR,282.74,351.53,68.79
+MEM,32467,"Miami, FL (Metropolitan Area)",FLL MIA,216.56,306.39,89.83
+MFR,32575,"Los Angeles, CA (Metropolitan Area)",SNA LAX,144.31,200.07,55.76
+MHT,30852,"Washington, DC (Metropolitan Area)",IAD DCA BWI,197.90,240.89,42.99
+MIA,30194,"Dallas/Fort Worth, TX",DAL DFW,262.49,319.96,57.47
+MIA,30721,"Boston, MA (Metropolitan Area)",BOS PVD,264.54,265.81,1.28
+MIA,30852,"Washington, DC (Metropolitan Area)",BWI IAD DCA,220.69,268.19,47.50
+MIA,30977,"Chicago, IL",MDW ORD,202.41,242.28,39.87
+MIA,31453,"Houston, TX",IAH HOU,233.62,261.11,27.48
+MIA,31703,"New York City, NY (Metropolitan Area)",JFK EWR LGA HPN,242.99,276.62,33.64
+MIA,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,393.30,416.44,23.14
+MIA,32575,"Los Angeles, CA (Metropolitan Area)",ONT SNA LAX,314.46,483.48,169.01
+MKE,30194,"Dallas/Fort Worth, TX",DAL DFW,291.00,315.29,24.29
+MKE,30852,"Washington, DC (Metropolitan Area)",DCA BWI,243.92,266.56,22.63
+MKE,31453,"Houston, TX",HOU IAH,215.46,296.76,81.29
+MKE,31703,"New York City, NY (Metropolitan Area)",EWR LGA,260.86,348.08,87.22
+MKE,32467,"Miami, FL (Metropolitan Area)",FLL MIA,255.38,290.76,35.39
+MKE,32575,"Los Angeles, CA (Metropolitan Area)",SNA LAX,327.32,340.58,13.26
+MSN,31703,"New York City, NY (Metropolitan Area)",EWR LGA,247.12,316.76,69.64
+MSP,30466,"Phoenix, AZ",AZA PHX,177.99,274.40,96.42
+MSP,30852,"Washington, DC (Metropolitan Area)",IAD BWI DCA,265.36,285.33,19.97
+MSP,30977,"Chicago, IL",MDW ORD,224.99,249.29,24.30
+MSP,31453,"Houston, TX",HOU IAH,224.64,292.23,67.59
+MSP,31703,"New York City, NY (Metropolitan Area)",EWR JFK LGA,302.80,388.98,86.18
+MSP,32457,"San Francisco, CA (Metropolitan Area)",SFO SJC,334.37,473.26,138.89
+MSP,32467,"Miami, FL (Metropolitan Area)",FLL MIA,273.78,288.90,15.12
+MSP,32575,"Los Angeles, CA (Metropolitan Area)",LAX ONT SNA,307.90,470.06,162.16
+MSP,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,176.86,253.26,76.40
+MSY,30194,"Dallas/Fort Worth, TX",DFW DAL,208.97,225.64,16.67
+MSY,30721,"Boston, MA (Metropolitan Area)",BOS PVD,242.54,265.54,23.01
+MSY,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,260.55,285.37,24.82
+MSY,30977,"Chicago, IL",MDW ORD,212.41,219.37,6.96
+MSY,31453,"Houston, TX",HOU IAH,249.74,257.41,7.67
+MSY,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,229.53,257.95,28.43
+MSY,32457,"San Francisco, CA (Metropolitan Area)",OAK SJC SFO,247.12,330.95,83.82
+MSY,32467,"Miami, FL (Metropolitan Area)",FLL MIA,157.17,227.89,70.72
+MSY,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,292.76,359.52,66.76
+MYR,30721,"Boston, MA (Metropolitan Area)",PVD BOS,140.26,151.52,11.26
+MYR,30852,"Washington, DC (Metropolitan Area)",BWI DCA,221.13,250.63,29.50
+MYR,31703,"New York City, NY (Metropolitan Area)",SWF LGA EWR,105.52,158.65,53.14
+OAK,32575,"Los Angeles, CA (Metropolitan Area)",LAX LGB BUR ONT SNA,192.25,228.02,35.78
+OKC,30852,"Washington, DC (Metropolitan Area)",BWI DCA,297.99,310.15,12.15
+OKC,30977,"Chicago, IL",MDW ORD,254.80,278.17,23.38
+OKC,31453,"Houston, TX",HOU IAH,246.60,280.26,33.67
+OKC,31703,"New York City, NY (Metropolitan Area)",LGA EWR,328.75,330.99,2.24
+OKC,32575,"Los Angeles, CA (Metropolitan Area)",ONT SNA LAX,274.56,316.55,41.99
+OMA,30194,"Dallas/Fort Worth, TX",DAL DFW,203.65,289.74,86.09
+OMA,30466,"Phoenix, AZ",AZA PHX,128.22,292.57,164.35
+OMA,30852,"Washington, DC (Metropolitan Area)",DCA BWI,282.54,311.73,29.20
+OMA,30977,"Chicago, IL",MDW ORD,240.80,250.22,9.43
+OMA,31453,"Houston, TX",HOU IAH,288.94,329.40,40.47
+OMA,31703,"New York City, NY (Metropolitan Area)",EWR LGA,301.09,326.58,25.49
+OMA,32467,"Miami, FL (Metropolitan Area)",FLL MIA,278.04,294.17,16.13
+OMA,32575,"Los Angeles, CA (Metropolitan Area)",LAX SNA,279.51,313.94,34.43
+OMA,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,115.24,300.94,185.71
+ONT,30194,"Dallas/Fort Worth, TX",DAL DFW,228.66,247.17,18.52
+ONT,30852,"Washington, DC (Metropolitan Area)",BWI DCA,283.50,325.76,42.26
+ONT,30977,"Chicago, IL",MDW ORD,344.97,367.89,22.92
+ONT,31453,"Houston, TX",IAH HOU,266.48,300.41,33.93
+ONT,31703,"New York City, NY (Metropolitan Area)",LGA JFK EWR,224.89,322.36,97.48
+ONT,32457,"San Francisco, CA (Metropolitan Area)",SFO OAK SJC,211.03,224.00,12.97
+ONT,32467,"Miami, FL (Metropolitan Area)",MIA FLL,314.46,370.86,56.39
+ORD,30194,"Dallas/Fort Worth, TX",DAL DFW,172.11,236.63,64.52
+ORD,30647,"Cleveland, OH (Metropolitan Area)",CAK CLE,218.97,227.37,8.40
+ORD,30721,"Boston, MA (Metropolitan Area)",BOS PVD,171.48,275.07,103.59
+ORD,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,205.10,265.41,60.32
+ORD,31703,"New York City, NY (Metropolitan Area)",JFK EWR LGA HPN,162.61,347.11,184.50
+ORD,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,334.57,338.47,3.90
+ORD,32467,"Miami, FL (Metropolitan Area)",FLL MIA,216.47,242.28,25.81
+ORD,32575,"Los Angeles, CA (Metropolitan Area)",BUR LAX SNA ONT,217.53,367.89,150.36
+ORF,30721,"Boston, MA (Metropolitan Area)",PVD BOS,178.28,229.06,50.77
+ORF,30977,"Chicago, IL",MDW ORD,250.38,257.27,6.89
+ORF,31453,"Houston, TX",HOU IAH,252.50,310.58,58.08
+ORF,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,190.84,228.36,37.52
+ORF,32467,"Miami, FL (Metropolitan Area)",FLL MIA,160.15,255.23,95.08
+PAE,32575,"Los Angeles, CA (Metropolitan Area)",LAX SNA,176.97,215.98,39.01
+PBI,30721,"Boston, MA (Metropolitan Area)",PVD BOS,221.85,260.23,38.39
+PBI,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,217.99,314.36,96.37
+PBI,31703,"New York City, NY (Metropolitan Area)",JFK ISP EWR HPN LGA,220.84,285.13,64.29
+PDX,30194,"Dallas/Fort Worth, TX",DAL DFW,213.13,247.38,34.25
+PDX,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,295.56,374.55,78.99
+PDX,30977,"Chicago, IL",MDW ORD,221.38,262.64,41.26
+PDX,31453,"Houston, TX",HOU IAH,259.14,274.74,15.60
+PDX,31703,"New York City, NY (Metropolitan Area)",EWR JFK LGA,325.48,358.39,32.91
+PDX,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,182.89,210.87,27.98
+PDX,32467,"Miami, FL (Metropolitan Area)",MIA FLL,312.85,326.13,13.27
+PDX,32575,"Los Angeles, CA (Metropolitan Area)",BUR ONT LAX SNA,191.62,226.04,34.42
+PHL,30194,"Dallas/Fort Worth, TX",DAL DFW,262.15,334.15,72.01
+PHL,30721,"Boston, MA (Metropolitan Area)",BOS PVD,180.70,386.58,205.88
+PHL,30977,"Chicago, IL",MDW ORD,227.71,241.44,13.73
+PHL,31453,"Houston, TX",HOU IAH,235.15,269.37,34.21
+PHL,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,280.98,377.92,96.95
+PHL,32467,"Miami, FL (Metropolitan Area)",FLL MIA,189.67,266.54,76.87
+PHL,32575,"Los Angeles, CA (Metropolitan Area)",ONT SNA LAX,347.34,422.55,75.22
+PHX,30194,"Dallas/Fort Worth, TX",DAL DFW,254.77,276.88,22.11
+PHX,30721,"Boston, MA (Metropolitan Area)",BOS PVD,291.60,299.05,7.46
+PHX,30852,"Washington, DC (Metropolitan Area)",BWI IAD DCA,314.61,370.64,56.03
+PHX,30977,"Chicago, IL",MDW ORD,220.32,268.05,47.73
+PHX,31453,"Houston, TX",HOU IAH,234.97,254.28,19.31
+PHX,31703,"New York City, NY (Metropolitan Area)",LGA JFK EWR,254.09,327.31,73.22
+PHX,32457,"San Francisco, CA (Metropolitan Area)",SFO OAK SJC,196.47,277.96,81.49
+PHX,32467,"Miami, FL (Metropolitan Area)",FLL MIA,282.52,350.81,68.30
+PHX,32575,"Los Angeles, CA (Metropolitan Area)",LGB LAX SNA BUR ONT,160.82,232.00,71.19
+PIT,30194,"Dallas/Fort Worth, TX",DAL DFW,207.89,309.85,101.96
+PIT,30721,"Boston, MA (Metropolitan Area)",PVD BOS,174.34,196.49,22.15
+PIT,30852,"Washington, DC (Metropolitan Area)",IAD DCA BWI,226.47,263.07,36.60
+PIT,30977,"Chicago, IL",MDW ORD,228.18,242.26,14.08
+PIT,31453,"Houston, TX",HOU IAH,304.97,354.99,50.02
+PIT,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,148.04,182.04,34.00
+PIT,32467,"Miami, FL (Metropolitan Area)",FLL MIA,182.92,242.07,59.15
+PIT,32575,"Los Angeles, CA (Metropolitan Area)",LAX SNA,307.03,364.08,57.05
+PIT,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,120.32,238.94,118.62
+PNS,30194,"Dallas/Fort Worth, TX",DFW DAL,278.60,278.80,0.20
+PNS,30852,"Washington, DC (Metropolitan Area)",BWI DCA,266.77,315.80,49.03
+PNS,30977,"Chicago, IL",MDW ORD,205.24,229.01,23.76
+PNS,32467,"Miami, FL (Metropolitan Area)",FLL MIA,140.19,287.28,147.09
+PSC,30466,"Phoenix, AZ",AZA PHX,107.88,283.25,175.36
+PSC,32575,"Los Angeles, CA (Metropolitan Area)",BUR LAX,169.71,199.10,29.39
+PSP,30852,"Washington, DC (Metropolitan Area)",IAD DCA,395.78,436.95,41.17
+PSP,31703,"New York City, NY (Metropolitan Area)",JFK EWR,420.74,507.11,86.37
+PSP,32457,"San Francisco, CA (Metropolitan Area)",SFO SJC OAK,222.51,249.50,26.98
+PVD,30852,"Washington, DC (Metropolitan Area)",DCA BWI,215.78,268.31,52.53
+PVD,32467,"Miami, FL (Metropolitan Area)",FLL MIA,220.96,265.81,44.86
+PVU,30466,"Phoenix, AZ",AZA PHX,90.53,104.96,14.44
+PWM,30852,"Washington, DC (Metropolitan Area)",DCA BWI,232.26,251.65,19.39
+PWM,31703,"New York City, NY (Metropolitan Area)",EWR LGA,184.65,259.67,75.02
+RDM,32575,"Los Angeles, CA (Metropolitan Area)",BUR LAX,188.86,218.60,29.74
+RDU,30194,"Dallas/Fort Worth, TX",DAL DFW,241.96,270.98,29.03
+RDU,30721,"Boston, MA (Metropolitan Area)",PVD MHT BOS,136.84,200.80,63.96
+RDU,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,220.74,248.73,27.99
+RDU,30977,"Chicago, IL",MDW ORD,225.96,248.30,22.35
+RDU,31453,"Houston, TX",HOU IAH,258.03,272.22,14.19
+RDU,31703,"New York City, NY (Metropolitan Area)",ISP HPN JFK EWR LGA,107.59,180.93,73.34
+RDU,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,370.66,380.45,9.79
+RDU,32467,"Miami, FL (Metropolitan Area)",FLL MIA,179.60,200.37,20.77
+RDU,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,306.04,383.81,77.76
+RIC,31453,"Houston, TX",HOU IAH,238.42,322.52,84.11
+RIC,31703,"New York City, NY (Metropolitan Area)",JFK LGA EWR,213.36,244.28,30.92
+RIC,32467,"Miami, FL (Metropolitan Area)",FLL MIA,173.61,258.92,85.32
+RNO,30194,"Dallas/Fort Worth, TX",DAL DFW,255.73,333.17,77.43
+RNO,31703,"New York City, NY (Metropolitan Area)",LGA JFK EWR,292.91,409.31,116.40
+RNO,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,222.89,262.77,39.89
+RNO,32575,"Los Angeles, CA (Metropolitan Area)",LAX LGB BUR SNA ONT,192.77,230.84,38.07
+ROC,30852,"Washington, DC (Metropolitan Area)",DCA BWI,220.60,269.11,48.51
+ROC,31703,"New York City, NY (Metropolitan Area)",JFK EWR LGA,170.63,228.19,57.55
+ROC,32467,"Miami, FL (Metropolitan Area)",FLL MIA,233.72,258.23,24.51
+ROC,33195,"Tampa, FL (Metropolitan Area)",LAL TPA,114.88,204.55,89.67
+RSW,30194,"Dallas/Fort Worth, TX",DAL DFW,264.28,339.94,75.66
+RSW,30647,"Cleveland, OH (Metropolitan Area)",CAK CLE,171.14,216.00,44.86
+RSW,30721,"Boston, MA (Metropolitan Area)",MHT PVD BOS,195.96,270.59,74.63
+RSW,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,271.53,306.72,35.19
+RSW,30977,"Chicago, IL",MDW ORD,258.55,258.94,0.39
+RSW,31703,"New York City, NY (Metropolitan Area)",ISP JFK EWR LGA HPN,172.85,281.40,108.55
+RSW,32575,"Los Angeles, CA (Metropolitan Area)",LAX SNA,401.33,483.75,82.42
+SAN,30194,"Dallas/Fort Worth, TX",DAL DFW,222.52,270.86,48.34
+SAN,30721,"Boston, MA (Metropolitan Area)",BOS PVD,319.24,319.56,0.32
+SAN,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,290.32,373.11,82.79
+SAN,30977,"Chicago, IL",MDW ORD,202.65,230.72,28.07
+SAN,31453,"Houston, TX",HOU IAH,320.62,354.27,33.65
+SAN,31703,"New York City, NY (Metropolitan Area)",LGA JFK EWR,280.14,357.15,77.01
+SAN,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO OAK,177.64,203.76,26.12
+SAN,32467,"Miami, FL (Metropolitan Area)",FLL MIA,302.44,376.04,73.60
+SAT,30194,"Dallas/Fort Worth, TX",DAL DFW,251.45,264.60,13.15
+SAT,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,271.06,333.64,62.58
+SAT,30977,"Chicago, IL",MDW ORD,267.46,298.91,31.45
+SAT,31703,"New York City, NY (Metropolitan Area)",LGA EWR JFK,280.13,330.42,50.29
+SAT,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,244.82,318.38,73.56
+SAT,32467,"Miami, FL (Metropolitan Area)",FLL MIA,212.23,306.32,94.09
+SAT,32575,"Los Angeles, CA (Metropolitan Area)",ONT LAX SNA,276.82,318.26,41.44
+SAV,30194,"Dallas/Fort Worth, TX",DAL DFW,232.23,294.59,62.36
+SAV,30721,"Boston, MA (Metropolitan Area)",PVD BOS,186.94,213.68,26.74
+SAV,30852,"Washington, DC (Metropolitan Area)",DCA IAD BWI,242.02,250.95,8.93
+SAV,30977,"Chicago, IL",MDW ORD,259.83,283.97,24.14
+SAV,31703,"New York City, NY (Metropolitan Area)",JFK EWR LGA,184.81,226.73,41.92
+SBA,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO,205.21,241.20,35.98
+SDF,30194,"Dallas/Fort Worth, TX",DAL DFW,219.83,299.22,79.40
+SDF,30852,"Washington, DC (Metropolitan Area)",IAD DCA BWI,234.35,242.67,8.33
+SDF,30977,"Chicago, IL",MDW ORD,219.45,249.27,29.82
+SDF,31453,"Houston, TX",HOU IAH,271.74,325.38,53.63
+SDF,31703,"New York City, NY (Metropolitan Area)",EWR LGA,256.86,313.92,57.06
+SDF,32467,"Miami, FL (Metropolitan Area)",FLL MIA,199.27,282.74,83.48
+SDF,32575,"Los Angeles, CA (Metropolitan Area)",SNA LAX,368.73,378.58,9.85
+SDF,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,103.95,239.77,135.82
+SEA,30194,"Dallas/Fort Worth, TX",DAL DFW,210.11,248.76,38.65
+SEA,30852,"Washington, DC (Metropolitan Area)",BWI IAD DCA,294.04,352.83,58.79
+SEA,30977,"Chicago, IL",MDW ORD,190.17,232.30,42.13
+SEA,31453,"Houston, TX",HOU IAH,283.55,301.84,18.29
+SEA,31703,"New York City, NY (Metropolitan Area)",EWR LGA JFK,283.99,349.71,65.72
+SEA,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,194.87,230.37,35.49
+SEA,32467,"Miami, FL (Metropolitan Area)",FLL MIA,327.55,333.56,6.01
+SEA,32575,"Los Angeles, CA (Metropolitan Area)",LGB ONT SNA LAX BUR,171.12,215.78,44.66
+SFO,30194,"Dallas/Fort Worth, TX",DAL DFW,230.72,284.58,53.86
+SFO,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,355.74,467.12,111.38
+SFO,30977,"Chicago, IL",MDW ORD,236.67,338.47,101.80
+SFO,31453,"Houston, TX",HOU IAH,280.69,358.66,77.97
+SFO,31703,"New York City, NY (Metropolitan Area)",LGA JFK EWR,286.48,571.70,285.22
+SFO,32467,"Miami, FL (Metropolitan Area)",FLL MIA,382.59,416.44,33.85
+SFO,32575,"Los Angeles, CA (Metropolitan Area)",LAX BUR ONT SNA,172.46,236.52,64.07
+SJC,30194,"Dallas/Fort Worth, TX",DAL DFW,312.19,384.84,72.65
+SJC,30852,"Washington, DC (Metropolitan Area)",DCA BWI,292.98,315.60,22.62
+SJC,30977,"Chicago, IL",MDW ORD,307.43,334.57,27.14
+SJC,32575,"Los Angeles, CA (Metropolitan Area)",LGB LAX ONT BUR SNA,173.13,270.75,97.62
+SLC,30194,"Dallas/Fort Worth, TX",DAL DFW,220.24,271.20,50.95
+SLC,30852,"Washington, DC (Metropolitan Area)",BWI IAD DCA,370.42,431.18,60.76
+SLC,30977,"Chicago, IL",MDW ORD,318.83,350.55,31.71
+SLC,31453,"Houston, TX",HOU IAH,324.61,359.19,34.57
+SLC,31703,"New York City, NY (Metropolitan Area)",LGA EWR JFK,307.37,490.70,183.33
+SLC,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,219.08,280.52,61.44
+SLC,32467,"Miami, FL (Metropolitan Area)",MIA FLL,353.43,443.98,90.54
+SLC,32575,"Los Angeles, CA (Metropolitan Area)",LGB LAX ONT BUR SNA,208.78,298.98,90.19
+SMF,30194,"Dallas/Fort Worth, TX",DAL DFW,279.33,318.91,39.58
+SMF,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,303.79,326.21,22.42
+SMF,30977,"Chicago, IL",MDW ORD,326.67,343.79,17.12
+SMF,31453,"Houston, TX",HOU IAH,336.20,368.36,32.16
+SMF,31703,"New York City, NY (Metropolitan Area)",LGA JFK EWR,273.94,401.41,127.47
+SMF,32467,"Miami, FL (Metropolitan Area)",FLL MIA,359.76,368.91,9.15
+SMF,32575,"Los Angeles, CA (Metropolitan Area)",LAX LGB BUR ONT SNA,179.69,259.94,80.25
+SNA,30194,"Dallas/Fort Worth, TX",DAL DFW,291.84,399.43,107.59
+SNA,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,355.87,427.28,71.41
+SNA,30977,"Chicago, IL",MDW ORD,246.10,326.05,79.95
+SNA,31453,"Houston, TX",HOU IAH,250.76,327.27,76.51
+SNA,31703,"New York City, NY (Metropolitan Area)",LGA EWR JFK,331.93,565.44,233.51
+SNA,32457,"San Francisco, CA (Metropolitan Area)",OAK SFO SJC,228.02,270.75,42.73
+SNA,32467,"Miami, FL (Metropolitan Area)",MIA FLL,443.87,457.30,13.43
+SRQ,30647,"Cleveland, OH (Metropolitan Area)",CAK CLE,127.89,172.12,44.24
+SRQ,30721,"Boston, MA (Metropolitan Area)",PVD BOS,195.88,263.28,67.40
+SRQ,30852,"Washington, DC (Metropolitan Area)",IAD DCA BWI,148.28,310.06,161.78
+SRQ,30977,"Chicago, IL",MDW ORD,268.45,321.09,52.63
+SRQ,31066,"Columbus, OH",LCK CMH,121.14,266.08,144.94
+SRQ,31703,"New York City, NY (Metropolitan Area)",ISP HPN JFK EWR LGA,152.95,286.56,133.61
+STL,30194,"Dallas/Fort Worth, TX",DAL DFW,253.88,278.33,24.45
+STL,30852,"Washington, DC (Metropolitan Area)",DCA BWI IAD,249.12,334.43,85.31
+STL,30977,"Chicago, IL",MDW ORD,247.24,277.43,30.19
+STL,31453,"Houston, TX",HOU IAH,274.00,324.92,50.93
+STL,31703,"New York City, NY (Metropolitan Area)",LGA EWR,236.10,280.05,43.95
+STL,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,330.33,395.08,64.75
+STL,32467,"Miami, FL (Metropolitan Area)",MIA FLL,302.07,307.44,5.36
+STL,32575,"Los Angeles, CA (Metropolitan Area)",LGB BUR LAX ONT SNA,257.85,342.85,85.00
+STS,32575,"Los Angeles, CA (Metropolitan Area)",BUR LAX SNA,158.62,208.64,50.01
+SYR,31703,"New York City, NY (Metropolitan Area)",JFK LGA,177.01,255.87,78.87
+SYR,32467,"Miami, FL (Metropolitan Area)",FLL MIA,191.82,324.27,132.46
+SYR,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,148.25,206.19,57.93
+TPA,30194,"Dallas/Fort Worth, TX",DAL DFW,212.96,255.29,42.33
+TPA,30647,"Cleveland, OH (Metropolitan Area)",CAK CLE,149.87,165.26,15.40
+TPA,30721,"Boston, MA (Metropolitan Area)",PVD BOS MHT,220.17,268.32,48.15
+TPA,30852,"Washington, DC (Metropolitan Area)",BWI IAD DCA,243.74,254.79,11.06
+TPA,30977,"Chicago, IL",MDW ORD,210.76,215.86,5.11
+TPA,31453,"Houston, TX",HOU IAH,256.50,263.30,6.80
+TPA,31703,"New York City, NY (Metropolitan Area)",ISP JFK LGA HPN EWR,172.97,223.59,50.62
+TPA,32457,"San Francisco, CA (Metropolitan Area)",SJC SFO,334.94,367.46,32.52
+TPA,32467,"Miami, FL (Metropolitan Area)",FLL MIA,124.73,315.30,190.57
+TPA,32575,"Los Angeles, CA (Metropolitan Area)",LAX ONT SNA,340.74,405.51,64.77
+TUL,30194,"Dallas/Fort Worth, TX",DAL DFW,224.43,293.04,68.61
+TUL,31453,"Houston, TX",HOU IAH,247.35,282.25,34.90
+TUS,30194,"Dallas/Fort Worth, TX",DAL DFW,223.61,293.44,69.83
+TUS,30852,"Washington, DC (Metropolitan Area)",BWI DCA IAD,327.09,407.24,80.15
+TUS,30977,"Chicago, IL",MDW ORD,286.33,346.87,60.55
+TUS,31703,"New York City, NY (Metropolitan Area)",EWR LGA,366.29,375.57,9.28
+TUS,32457,"San Francisco, CA (Metropolitan Area)",OAK SJC SFO,216.82,275.13,58.30
+TUS,32575,"Los Angeles, CA (Metropolitan Area)",SNA LAX,205.07,227.51,22.44
+TYS,30852,"Washington, DC (Metropolitan Area)",IAD DCA,229.43,269.30,39.87
+TYS,31703,"New York City, NY (Metropolitan Area)",EWR LGA,187.64,362.57,174.92
+TYS,32467,"Miami, FL (Metropolitan Area)",FLL MIA,143.71,305.81,162.10
+TYS,33195,"Tampa, FL (Metropolitan Area)",PIE TPA,86.59,305.62,219.03
+VRB,30721,"Boston, MA (Metropolitan Area)",PVD BOS,146.76,220.25,73.49
+VRB,31703,"New York City, NY (Metropolitan Area)",ISP JFK HPN,147.54,204.13,56.59
